@@ -1,0 +1,20 @@
+{
+  "title": "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4 (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of Flammenkamp's twelve losing-length conjecture for the normal-play octal games .0^(k-1)7 (all k >= 4, failures at k = 2 and k = 3, hand proof for 3k-1, and first-occurrence companions 8 and 16). Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion paper: https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "octal games",
+    "Sprague-Grundy",
+    "combinatorial game theory",
+    "Flammenkamp conjecture"
+  ]
+}

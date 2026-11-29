@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero",
+    "OctalGameTwelve.isLosing_iff_G_eq_zero",
+    "OctalGameTwelve.flammenkampTwelve_strictlyIncreasing",
+    "OctalGameTwelve.G_of_lt",
+    "OctalGameTwelve.G_eq_one_of_mem_Ico",
+    "OctalGameTwelve.G_eq_two_of_mem_Ico",
+    "OctalGameTwelve.G_three_mul_sub_one",
+    "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one",
+    "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6",
+    "OctalGameTwelve.flammenkamp_twelve_losing_lengths",
+    "OctalGameTwelve.flammenkamp_twelve_losing_positions",
+    "OctalGameTwelve.flammenkamp_first_twelve_losing_list",
+    "OctalGameTwelve.thirteenth_losing_k4",
+    "OctalGameTwelve.thirteenth_losing_k5",
+    "OctalGameTwelve.k4_values_0_to_20",
+    "OctalGameTwelve.flammenkamp_fails_k2",
+    "OctalGameTwelve.flammenkamp_fails_k3",
+    "OctalGameTwelve.first_val_8_all_k_ge_3",
+    "OctalGameTwelve.first_val_8_fails_k2",
+    "OctalGameTwelve.first_val_16_all_k_ge_5",
+    "OctalGameTwelve.first_val_16_fails_k3_k4"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

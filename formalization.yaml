@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4"
+  description: >-
+    Unconditional pure-kernel Lean 4 (v4.35.0) + Mathlib formalization proving
+    Achim Flammenkamp's twelve losing-length conjecture for the normal-play octal
+    games .0^(k-1)7: for every integer k >= 4, the first twelve nontrivial losing
+    lengths n >= k are 3k-1, 5k-1, 9k-3, 13k-5, 17k-5, 21k-7, 29k-9, 33k-11,
+    41k-11, 49k-13, 65k-19, and 69k-19, while the twelve-length law fails at
+    k = 2 and k = 3. The development proves the full normal-play Sprague-Grundy
+    equivalence, pairs a reflected 175-run symbolic certificate valid for every
+    k >= 23 (sharp: fails at k = 22) with 21 reflected concrete certificates for
+    2 <= k <= 22, includes the hand proof for 3k-1 (k >= 2), and proves the
+    first-occurrence companion laws for nimbers 8 (20k-5, k >= 3) and 16
+    (40k-10, k >= 5). Companion paper (2/6 main results pure-kernel Lean 4,
+    3/6 written theory, 1/6 cert + partial Lean; Conjecture 7 open):
+    https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths.
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["91A46", "05A15", "68W30", "68V20"]
+
+sources:
+  - title: "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths"
+    type: paper
+    location: "https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion Draft 2 preprint. Pure-kernel Lean 4 proves 2 of 6 main results
+      completely (Theorem 1 settling Flammenkamp's conjecture for all k >= 4 and
+      k = 2, 3 failures; Proposition 2 hand proof for 3k-1) plus companions 8 and
+      16 of Proposition 6 (896 audited declarations, 21 compared theorems, zero
+      sorry, zero native_decide, standard axioms only). Generated and checked by
+      AI research agents built and directed by Tyler B. Hughes. No human
+      mathematician has yet refereed the proof.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proves all 21 compared theorems unconditionally in pure-kernel Lean 4.35 +
+    Mathlib (0 sorry, 0 native_decide, standard axioms propext, Classical.choice,
+    Quot.sound only; 896 audited declarations across OctalGameTwelve): complete
+    Sprague-Grundy normal-play equivalence, elementary hand proof for 3k-1
+    (k >= 2), Flammenkamp's twelve losing lengths for every k >= 4 (and all
+    n < 70k for k >= 6), failures at k = 2 and k = 3, exact 13th losing lengths
+    at k = 4 and k = 5, and first-occurrence companions 8 (20k-5, k >= 3) and
+    16 (40k-10, k >= 5). General written theory (Lemmas 3-4, Theorem 5) and
+    larger companions/13th-14th forms remain outside Lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agent pipeline built and directed by Tyler B. Hughes"
+      tool_setup: "Autonomous Lean 4 formalizer, reflected symbolic/concrete verifier builder, and blind cross-family Anthropic statement-fidelity auditor."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel Lean 4 formalization of Flammenkamp's twelve losing-length conjecture."
+  spend_usd: "not tracked"
+  notes: "Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: >-
+    Companions 32, 64, 128 and 13th/14th losing forms in Proposition 6 remain in
+    recompute.py and archived sweeps, and the general arbitrary-M written theory
+    (Lemma 3, Lemma 4, Theorem 5) is proved in writing rather than Lean 4;
+    Theorem 1 (all k >= 4 plus k = 2, 3 failures), Proposition 2 (3k-1 hand
+    proof), and companions 8 and 16 of Proposition 6 are proved unconditionally
+    in pure-kernel Lean 4.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "Independent blind cross-family Anthropic statement-fidelity auditor and referee"
+  notes: >-
+    Statement fidelity audited blind cross-family (Anthropic auditor, Google
+    formalizer; 2/2 Lean main claims EXACT). Mechanical checking via Lean 4.35
+    and Palomar preflight. No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "OctalGameTwelve"
+  statements:
+    - source: "Compared theorem isLosingPos_iff_xorSum_eq_zero"
+      lean: "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem isLosing_iff_G_eq_zero"
+      lean: "OctalGameTwelve.isLosing_iff_G_eq_zero"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkampTwelve_strictlyIncreasing"
+      lean: "OctalGameTwelve.flammenkampTwelve_strictlyIncreasing"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem G_of_lt"
+      lean: "OctalGameTwelve.G_of_lt"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem G_eq_one_of_mem_Ico"
+      lean: "OctalGameTwelve.G_eq_one_of_mem_Ico"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem G_eq_two_of_mem_Ico"
+      lean: "OctalGameTwelve.G_eq_two_of_mem_Ico"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem G_three_mul_sub_one"
+      lean: "OctalGameTwelve.G_three_mul_sub_one"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem first_losing_length_eq_three_mul_sub_one"
+      lean: "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_losing_below_70k_of_ge_6"
+      lean: "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_twelve_losing_lengths"
+      lean: "OctalGameTwelve.flammenkamp_twelve_losing_lengths"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_twelve_losing_positions"
+      lean: "OctalGameTwelve.flammenkamp_twelve_losing_positions"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_first_twelve_losing_list"
+      lean: "OctalGameTwelve.flammenkamp_first_twelve_losing_list"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thirteenth_losing_k4"
+      lean: "OctalGameTwelve.thirteenth_losing_k4"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thirteenth_losing_k5"
+      lean: "OctalGameTwelve.thirteenth_losing_k5"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem k4_values_0_to_20"
+      lean: "OctalGameTwelve.k4_values_0_to_20"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_fails_k2"
+      lean: "OctalGameTwelve.flammenkamp_fails_k2"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem flammenkamp_fails_k3"
+      lean: "OctalGameTwelve.flammenkamp_fails_k3"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem first_val_8_all_k_ge_3"
+      lean: "OctalGameTwelve.first_val_8_all_k_ge_3"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem first_val_8_fails_k2"
+      lean: "OctalGameTwelve.first_val_8_fails_k2"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem first_val_16_all_k_ge_5"
+      lean: "OctalGameTwelve.first_val_16_all_k_ge_5"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem first_val_16_fails_k3_k4"
+      lean: "OctalGameTwelve.first_val_16_fails_k3_k4"
+      module: "Challenge"
+      status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib."

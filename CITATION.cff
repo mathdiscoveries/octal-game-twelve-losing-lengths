@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4 (Lean 4 Formalization)"
+message: "If you use this formalization, please cite it as below."
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+repository-code: "https://github.com/mathdiscoveries/octal-game-twelve-losing-lengths"
+url: "https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths"
+date-released: 2026-11-28
