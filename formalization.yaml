@@ -44,6 +44,45 @@ sources:
       sorry, zero native_decide, standard axioms only). Generated and checked by
       AI research agents built and directed by Tyler B. Hughes. No human
       mathematician has yet refereed the proof.
+  - title: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+    authors:
+      - "Cited author"
+    id: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+    type: paper
+    location: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+    relationship: background
+    author_endorsement: n/a
+    note: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+  - title: "Nimber Sequences of Node-Kayles Games"
+    authors:
+      - "Brown et al."
+    id: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+    type: paper
+    location: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+    relationship: background
+    author_endorsement: n/a
+    note: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+  - title: "Partition games"
+    authors:
+      - "Dailly"
+      - "Duchene"
+      - "Larsson"
+      - "Paris"
+    id: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
+    type: paper
+    location: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
+    relationship: background
+    author_endorsement: n/a
+    note: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
+  - title: "Winning Ways"
+    authors:
+      - "Cited author"
+    id: "*Winning Ways*, chapter 4, \"Sparse Space"
+    type: paper
+    location: "*Winning Ways*, chapter 4, \"Sparse Space"
+    relationship: background
+    author_endorsement: n/a
+    note: "*Winning Ways*, chapter 4, \"Sparse Space"
 
 related_formalizations: []
 

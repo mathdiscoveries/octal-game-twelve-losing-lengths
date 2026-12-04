@@ -11,3 +11,10 @@ Unconditional pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization proving Ach
 ```sh
 lake build
 ```
+
+## Prior Work and Antecedents
+
+- *"[Flammenkamp, "Sprague-Grundy Values of Octal"* ([Flammenkamp, "Sprague-Grundy Values of Octal).
+- **Brown et al.**, *"Nimber Sequences of Node-Kayles Games"* (Brown et al., "Nimber Sequences of Node-Kayles Games", *J. Integer) — Brown et al., "Nimber Sequences of Node-Kayles Games", *J. Integer
+- **Dailly, Duchene, Larsson, and Paris**, *"Partition games"* (Dailly, Duchene, Larsson and Paris, "Partition games",) — Dailly, Duchene, Larsson and Paris, "Partition games",
+- *"Winning Ways"* (*Winning Ways*, chapter 4, "Sparse Space) — *Winning Ways*, chapter 4, "Sparse Space
