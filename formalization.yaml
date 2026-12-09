@@ -42,47 +42,66 @@ sources:
       k = 2, 3 failures; Proposition 2 hand proof for 3k-1) plus companions 8 and
       16 of Proposition 6 (896 audited declarations, 21 compared theorems, zero
       sorry, zero native_decide, standard axioms only). Generated and checked by
-      AI research agents built and directed by Tyler B. Hughes. No human
+      AI systems built and directed by Tyler B. Hughes. No human
       mathematician has yet refereed the proof.
-  - title: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+  - title: "Sprague-Grundy Values of Octal Games"
     authors:
-      - "Cited author"
-    id: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
-    type: paper
-    location: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
+      - "Achim Flammenkamp"
+    id: "https://wwwhomes.uni-bielefeld.de/achim/octal.html"
+    type: other
+    location: "https://wwwhomes.uni-bielefeld.de/achim/octal.html"
     relationship: background
     author_endorsement: n/a
-    note: "[Flammenkamp, \"Sprague-Grundy Values of Octal"
-  - title: "Nimber Sequences of Node-Kayles Games"
+    note: "Achim Flammenkamp's octal-games table (2026) poses the conjecture listing the exact twelve P-positions of the octal game .0^(k-1)7 for all k >= 4, proved here in pure-kernel Lean 4."
+  - title: "Nimber sequences of Node-Kayles games"
     authors:
-      - "Brown et al."
-    id: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+      - "Sierra Brown"
+      - "Spencer Daugherty"
+      - "Eugene Fiorini"
+      - "Barbara Maldonado"
+      - "Diego Manzano-Ruiz"
+      - "Sean Rainville"
+      - "Riley Waechter"
+      - "Tony W. H. Wong"
+    id: "https://cs.uwaterloo.ca/journals/JIS/VOL23/Wong/wong25.html"
     type: paper
-    location: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+    location: "https://cs.uwaterloo.ca/journals/JIS/VOL23/Wong/wong25.html"
     relationship: background
     author_endorsement: n/a
-    note: "Brown et al., \"Nimber Sequences of Node-Kayles Games\", *J. Integer"
+    note: "Brown et al. (2020), J. Integer Seq. 23, Art. 20.3.5 (citing OEIS A071426 and A071441), study Node-Kayles on powers of paths, an equivalent formulation of .0^(k-1)7."
   - title: "Partition games"
     authors:
-      - "Dailly"
-      - "Duchene"
-      - "Larsson"
-      - "Paris"
-    id: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
+      - "Antoine Dailly"
+      - "Éric Duchêne"
+      - "Urban Larsson"
+      - "Gabrielle Paris"
+    id: "https://doi.org/10.1016/j.dam.2020.05.032"
     type: paper
-    location: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
+    location: "https://doi.org/10.1016/j.dam.2020.05.032"
     relationship: background
     author_endorsement: n/a
-    note: "Dailly, Duchene, Larsson and Paris, \"Partition games\","
-  - title: "Winning Ways"
+    note: "Dailly, Duchêne, Larsson, and Paris (2020), Discrete Appl. Math. 285, 509-525 (DOI 10.1016/j.dam.2020.05.032; arXiv:1803.02621), establish parametric laws for partition-game families."
+  - title: "Winning Ways for Your Mathematical Plays"
     authors:
-      - "Cited author"
-    id: "*Winning Ways*, chapter 4, \"Sparse Space"
-    type: paper
-    location: "*Winning Ways*, chapter 4, \"Sparse Space"
+      - "Elwyn R. Berlekamp"
+      - "John H. Conway"
+      - "Richard K. Guy"
+    id: "https://doi.org/10.1201/9780429487330"
+    type: book
+    location: "https://doi.org/10.1201/9780429487330"
     relationship: background
     author_endorsement: n/a
-    note: "*Winning Ways*, chapter 4, \"Sparse Space"
+    note: "Berlekamp, Conway, and Guy (2nd ed., 2001; CRC Press 2018, DOI 10.1201/9780429487330), standard reference for octal-game notation and Sprague-Grundy theory (print edition not read in full)."
+  - title: "The arithmetic-periodicity of CUT for C = {1, 2c}"
+    authors:
+      - "Paul Ellis"
+      - "Thotsaporn Aek Thanatipanonda"
+    id: "https://doi.org/10.1016/j.dam.2022.08.027"
+    type: paper
+    location: "https://doi.org/10.1016/j.dam.2022.08.027"
+    relationship: background
+    author_endorsement: n/a
+    note: "Ellis and Thanatipanonda (2022), Discrete Appl. Math. 322, 391-403 (DOI 10.1016/j.dam.2022.08.027; arXiv:2203.02457), prove arithmetic-periodicity for parametric CUT games."
 
 related_formalizations: []
 
@@ -113,7 +132,7 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization of Flammenkamp's twelve losing-length conjecture."
   spend_usd: "not tracked"
-  notes: "Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and mechanically checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
