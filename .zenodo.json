@@ -1,20 +1,67 @@
 {
-  "title": "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4 (Lean 4 Formalization)",
-  "upload_type": "software",
-  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of Flammenkamp's twelve losing-length conjecture for the normal-play octal games .0^(k-1)7 (all k >= 4, failures at k = 2 and k = 3, hand proof for 3k-1, and first-occurrence companions 8 and 16). Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion paper: https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths.",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "license": "Apache-2.0",
+  "title": "Flammenkamp's Twelve Losing Lengths in the Octal Game .0^(k-1)7 for Every k >= 4",
+  "description": "Lean 4 + Mathlib formalization (octal-game-twelve-losing-lengths; 25 theorems selected for Palomar comparison; Solution.lean and the library: zero sorry, zero native_decide, standard axioms only; Challenge.lean states the compared theorems with intentional sorry placeholders) of Flammenkamp's conjecture on the octal game .0^(k-1)7: for every k >= 4 the first twelve losing lengths n >= k are 3k-1, 5k-1, 9k-3, 13k-5, 17k-5, 21k-7, 29k-9, 33k-11, 41k-11, 49k-13, 65k-19 and 69k-19. For every k >= 23 the Sprague-Grundy values below 70k follow one pattern of 175 runs, which fails at k = 22. The package also proves that 3k-1 is the first losing length among n >= k for every k >= 2, the candidate parity lemma, the soundness of the all-k symbolic-interval algorithm and its threshold bound T(M) <= M/2, the Sprague-Grundy theorem for this game, and the first occurrences of the values 8 and 16. Main results: 5 of 6 in pure-kernel Lean 4; Proposition 6 partly in Lean; Conjecture 7 open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
   "keywords": [
     "Lean 4",
-    "Mathlib",
+    "formalized mathematics",
+    "theorem proving",
     "octal games",
-    "Sprague-Grundy",
+    "Sprague-Grundy values",
     "combinatorial game theory",
     "Flammenkamp conjecture"
-  ]
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1017/S0305004100031509",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.dam.2020.05.032",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1201/9780429487330",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/gsm/146",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.23638/DMTCS-22-4-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.dam.2022.08.027",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.tcs.2008.12.053",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 }

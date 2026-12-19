@@ -16,3 +16,4 @@ public import OctalGameTwelve.Concrete10To13
 public import OctalGameTwelve.Concrete14To17
 public import OctalGameTwelve.Concrete18To22
 public import OctalGameTwelve.Main
+public import OctalGameTwelve.SymbolicAlgo

@@ -321,6 +321,7 @@ theorem zerosK2_check : checkConcreteZerosBlocks 2 63 runsK2Blocks [5, 9, 15, 21
 theorem first8K2_check : checkConcreteFirstValBlocks runsK2Blocks 69 8 = true := by rfl
 theorem evalK2_25_check : checkConcreteEvalBlocks runsK2Blocks 25 0 = true := by rfl
 theorem evalK2_35_check : checkConcreteEvalBlocks runsK2Blocks 35 0 = true := by rfl
+theorem evalK2_70_check : checkConcreteEvalBlocks runsK2Blocks 70 1 = true := by rfl
 theorem G_eq_zero_iff_k2 {n : ℕ} (hlo : 2 ≤ n) (hhi : n ≤ 63) :
     G 2 n = 0 ↔ n ∈ [5, 9, 15, 21, 25, 29, 35, 39, 43, 55, 59, 63] := by
   have hs := checkConcreteBlocksB_sound partK2_valid bktK2_sorted bktK2_contain lowK2_valid upK2_valid
@@ -334,6 +335,9 @@ theorem G_k2_25 : G 2 25 = 0 := by
 theorem G_k2_35 : G 2 35 = 0 := by
   have hs := checkConcreteBlocksB_sound partK2_valid bktK2_sorted bktK2_contain lowK2_valid upK2_valid
   exact concreteBlocks_eval_eq hs.2.2 (by omega) evalK2_35_check
+theorem G_k2_70 : G 2 70 = 1 := by
+  have hs := checkConcreteBlocksB_sound partK2_valid bktK2_sorted bktK2_contain lowK2_valid upK2_valid
+  exact concreteBlocks_eval_eq hs.2.2 (by omega) evalK2_70_check
 
 /-! ### Concrete Certificate for `k = 3` on `[0, 210)` (155 runs) -/
 

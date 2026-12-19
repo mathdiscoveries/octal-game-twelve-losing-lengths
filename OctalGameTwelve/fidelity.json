@@ -1,0 +1,1197 @@
+{
+  "schema_version": 2,
+  "target": "OctalGameTwelve",
+  "sources_sha256": "5c2fca65cecf0a8f336efadbc367d712914d1df3368bd6756b3568f532ee186c",
+  "external_hypotheses": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "claim_id": "thm_twelve",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_twelve_losing_lengths",
+      "informal_statement": "For all natural numbers k and n with 4 <= k, k <= n and n <= 69k - 19, `G k n = 0` holds if and only if n is a member of `flammenkampTwelve k`.",
+      "lean_statement_sha256": "87108a33590286112dbf5e1d9cb277616066fa4d58d2b76893502b2601ed7994",
+      "nonvacuous_witness": "OctalGameTwelve.flammenkamp_twelve_losing_lengths_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_runs_sharp",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.symRuns70_characterization_sharp",
+      "informal_statement": "The list `symRuns70` has length 175; for every natural number k with 23 <= k, every natural number n < 70k and every u in `symRuns70`, if `u.l.eval k <= n` and `n <= u.r.eval k` then `G k n = u.val`; and there is some u in `symRuns70` with `u.l.eval 22 <= 1539`, `1539 <= u.r.eval 22` and `G 22 1539 ≠ u.val`.",
+      "lean_statement_sha256": "7dcecb85f338f977095f0309605d690ab44461ba0e2f5a8faa361e153dcb5510",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_fails_k2",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_fails_k2",
+      "informal_statement": "For every natural number n with 2 <= n <= 63, `G 2 n = 0` holds if and only if n is one of 5, 9, 15, 21, 25, 29, 35, 39, 43, 55, 59, 63; moreover `G 2 25 = 0`, `IsLosing 2 25` holds and 25 is not a member of `flammenkampTwelve 2`; and it is not the case that for every natural number n with 2 <= n <= 69·2 - 19, `G 2 n = 0` holds if and only if n is a member of `flammenkampTwelve 2`.",
+      "lean_statement_sha256": "16336cb5b52c5e62c432cc235ca8f7a4837cae441c10b45d624e6e0c53d17eca",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_fails_k3",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_fails_k3",
+      "informal_statement": "For every natural number n with 3 <= n <= 112, `G 3 n = 0` holds if and only if n is one of 8, 14, 24, 32, 34, 46, 56, 66, 78, 88, 100, 112; moreover `G 3 32 = 0`, `IsLosing 3 32` holds and 32 is not a member of `flammenkampTwelve 3`; and it is not the case that for every natural number n with 3 <= n <= 69·3 - 19, `G 3 n = 0` holds if and only if n is a member of `flammenkampTwelve 3`.",
+      "lean_statement_sha256": "a6e8d41814696cebf695a4d77d090ffe33a808321a4e580141d3f0c848b21a05",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_first_length",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one",
+      "informal_statement": "For every natural number k with 2 <= k, `G k (3k - 1) = 0` and `IsLosing k (3k - 1)` hold, and for every natural number n with k <= n and n < 3k - 1, both `G k n ≠ 0` and `¬ IsLosing k n` hold.",
+      "lean_statement_sha256": "6f060b0ae5be4de08eb80486b85803ac2533af3b950cb75055e4802e8d4da737",
+      "nonvacuous_witness": "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "lem_parity",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.lem_candidate_parity",
+      "informal_statement": "For all natural numbers k and n with 2 <= k, k <= n and `G k n = 0`: (n - k) mod 2 = 1; `G k ((n - k - 1) / 2) ≠ G k ((n - k + 1) / 2)`; and there is a natural number e with 1 <= e, n = 2e - 1 + k and `G k e ≠ G k (e - 1)`.",
+      "lean_statement_sha256": "c84880ed984c13443db9392b016e882759d727375dc1be0fff2d6d25a6cafa41",
+      "nonvacuous_witness": "OctalGameTwelve.lem_candidate_parity_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "lem_soundness",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.lem_symbolic_soundness",
+      "informal_statement": "For every natural number M with 1 <= M, writing (runs, T) for `symRunAlgo M`, the following holds for every natural number k with T < k: the first entry of `runBreakpoints runs` is (0, 0), its last entry is (M, 0), and for every index i with i + 1 less than its length the evaluation at k of entry i is less than the evaluation at k of entry i + 1 (in ℤ); for every r in runs and every natural number n with `r.lo.eval k <= n` and `n < r.hi.eval k` (in ℤ), `G k n = r.val`; and for every natural number n < M·k there is some r in runs with `r.lo.eval k <= n`, `n < r.hi.eval k` and `G k n = r.val`.",
+      "lean_statement_sha256": "59dcb125d39c088fbf8b28d872ef266485aeeafbf358d3d0fd77c2b4597a1e37",
+      "nonvacuous_witness": "OctalGameTwelve.lem_symbolic_soundness_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_threshold",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.thm_threshold_bound",
+      "informal_statement": "(1) For every natural number M with 1 <= M and every entry p of `runBreakpoints` of the runs of `symRunAlgo M` with p ≠ (0, 0), `p.b <= 0` and `1 <= p.phi`. (2) For every natural number M with 1 <= M, the threshold of `symRunAlgo M` is at most M / 2, and for every natural number k with M / 2 < k and every natural number n < M·k there is a run r of `symRunAlgo M` with `r.lo.eval k <= n`, `n < r.hi.eval k` (in ℤ) and `G k n = r.val`. (3) For every natural number k with 2 <= k, k·k < (2k - 1)·k, and for every natural number n < (2k - 1)·k there is a run r of `symRunAlgo (2k - 1)` with `r.lo.eval k <= n`, `n < r.hi.eval k` (in ℤ) and `G k n = r.val`.",
+      "lean_statement_sha256": "e4806ade7986b70805d1b43479eb9451180c8ee3e60250abdae3c50d4e49f0f2",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_first_8",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.first_val_8_all_k_ge_3",
+      "informal_statement": "For every natural number k with 3 <= k, `G k (20k - 5) = 8`, and `G k n ≠ 8` for every natural number n < 20k - 5.",
+      "lean_statement_sha256": "57ea4efd31a35c3f33dbe09228ff520ae3800d44d1985fe0c8e8d1c8456f409a",
+      "nonvacuous_witness": "OctalGameTwelve.first_val_8_all_k_ge_3_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_first_16",
+      "is_main": true,
+      "lean_theorem": "OctalGameTwelve.first_val_16_all_k_ge_5",
+      "informal_statement": "For every natural number k with 5 <= k, `G k (40k - 10) = 16`, and `G k n ≠ 16` for every natural number n < 40k - 10.",
+      "lean_statement_sha256": "d8e13651c87499d160e4fa0782209caed630c9aa168ee836ece9e280252ec391",
+      "nonvacuous_witness": "OctalGameTwelve.first_val_16_all_k_ge_5_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_twelve_play",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_twelve_losing_positions",
+      "informal_statement": "For all natural numbers k and n with 4 <= k, k <= n and n <= 69k - 19, `IsLosing k n` holds if and only if n is a member of `flammenkampTwelve k`.",
+      "lean_statement_sha256": "801c390d1198808a36456a4ebcbab0764d79ad4feb102fe5a438b238d4114aa1",
+      "nonvacuous_witness": "OctalGameTwelve.flammenkamp_twelve_losing_positions_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_twelve_list",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_first_twelve_losing_list",
+      "informal_statement": "For every natural number k with 4 <= k, the list of the natural numbers n in 0, 1, ..., 69k - 19 (the list `List.range (69k - 18)`) with k <= n and `G k n = 0`, in increasing order, equals `flammenkampTwelve k`.",
+      "lean_statement_sha256": "9781cd74d6ea40f385bd71e2bf252cc1dfb26d46501e5a29adeaf7a4d5f5dd58",
+      "nonvacuous_witness": "OctalGameTwelve.flammenkamp_first_twelve_losing_list_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "thm_twelve_70k",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6",
+      "informal_statement": "For all natural numbers k and n with 6 <= k, k <= n and n < 70k, `G k n = 0` holds if and only if n is a member of `flammenkampTwelve k`.",
+      "lean_statement_sha256": "5cea06035a53fd309c8a2e39f9f194ae4bfcf5c2e145e192120226d1a008e4c6",
+      "nonvacuous_witness": "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "rem_thirteenth_k4",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.thirteenth_losing_k4",
+      "informal_statement": "`G 4 259 = 0`, `IsLosing 4 259` holds and `G 4 258 ≠ 0`, and for every natural number n with 4 <= n and n < 280, `G 4 n = 0` holds if and only if n is a member of the list `flammenkampTwelve 4 ++ [259]`.",
+      "lean_statement_sha256": "172a151308c1a90aa8ba229fc29675045f7e58280fb7ca9ebec497e8764164a1",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "rem_thirteenth_k5",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.thirteenth_losing_k5",
+      "informal_statement": "`G 5 328 = 0`, `IsLosing 5 328` holds and `G 5 327 ≠ 0`, and for every natural number n with 5 <= n and n < 350, `G 5 n = 0` holds if and only if n is a member of the list `flammenkampTwelve 5 ++ [328]`.",
+      "lean_statement_sha256": "0a048650a3fcdf1048f7b646df101f9f80faada6c554a14bcf4f7d1c1bce0051",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_zero_below_k",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.G_of_lt",
+      "informal_statement": "For all natural numbers k and n with n < k, `G k n = 0`.",
+      "lean_statement_sha256": "1ef82238099c74de2aa1192d96326125cbeb9d6801c78ab6b5f9538175fbe938",
+      "nonvacuous_witness": "OctalGameTwelve.G_of_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_one_block",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.G_eq_one_of_mem_Ico",
+      "informal_statement": "For all natural numbers k and n with 1 <= k, k <= n and n < 2k, `G k n = 1`.",
+      "lean_statement_sha256": "4a3a6453ef67f44cc39cb798edecb1ba1391ccdef3e1aa495a4c0f09bab3bf32",
+      "nonvacuous_witness": "OctalGameTwelve.G_eq_one_of_mem_Ico_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_two_block",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.G_eq_two_of_mem_Ico",
+      "informal_statement": "For all natural numbers k and n with 2 <= k, 2k <= n and n < 3k - 1, `G k n = 2`.",
+      "lean_statement_sha256": "6f0868fd5c76dde6a6ebe63b73d930161cb762cd875f9504f4d88220800c98fa",
+      "nonvacuous_witness": "OctalGameTwelve.G_eq_two_of_mem_Ico_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_zero_at_3k",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.G_three_mul_sub_one",
+      "informal_statement": "For every natural number k with 1 <= k, `G k (3k - 1) = 0`.",
+      "lean_statement_sha256": "68df29e7285b1d43260fce7f33c01ee9a8711b05a6563d47e95fa25fe5f44074",
+      "nonvacuous_witness": "OctalGameTwelve.G_three_mul_sub_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "lem_parity_play",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.lem_candidate_parity_isLosing",
+      "informal_statement": "For all natural numbers k and n with 2 <= k, k <= n and `IsLosing k n`: (n - k) mod 2 = 1; `G k ((n - k - 1) / 2) ≠ G k ((n - k + 1) / 2)`; and there is a natural number e with 1 <= e, n = 2e - 1 + k and `G k e ≠ G k (e - 1)`.",
+      "lean_statement_sha256": "d8abf9019fddd7c59153edd3c130897369531af7d0db156e662c01498c3c4755",
+      "nonvacuous_witness": "OctalGameTwelve.lem_candidate_parity_isLosing_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "sg_positions",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero",
+      "informal_statement": "For every natural number k with 0 < k and every list P of natural numbers, `IsLosingPos k P` holds if and only if `xorSum k P = 0`.",
+      "lean_statement_sha256": "123ba3b08d750f6b0957de8b4c6f5653908c56a26ad3f9d12f5eb5956da59aca",
+      "nonvacuous_witness": "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "sg_row",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.isLosing_iff_G_eq_zero",
+      "informal_statement": "For all natural numbers k and n with 0 < k, `IsLosing k n` holds if and only if `G k n = 0`.",
+      "lean_statement_sha256": "81216de37bd1afe90a7e88d671fb7d88dac4e5e5e738466e0178fc5307384bec",
+      "nonvacuous_witness": "OctalGameTwelve.isLosing_iff_G_eq_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_first_8_k2",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.first_val_8_fails_k2",
+      "informal_statement": "`G 2 (20·2 - 5) ≠ 8`, `G 2 69 = 8`, and `G 2 n ≠ 8` for every natural number n < 69.",
+      "lean_statement_sha256": "8f2a6bf05b08097d4eacdaf4b8d4b1d986964c9876adc560d48c5e7fcdb85406",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "prop_first_16_small",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.first_val_16_fails_k2_k3_k4",
+      "informal_statement": "`G 2 (40·2 - 10) ≠ 16`, `G 3 (40·3 - 10) ≠ 16` and `G 4 (40·4 - 10) ≠ 16`.",
+      "lean_statement_sha256": "531ee17ce85cbe7b43138acb8a214f857be6800affbf5d200bf6f9c4c7eef58c",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "ex_k4_values",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.k4_values_0_to_20",
+      "informal_statement": "The list of `G 4 n` for n = 0, 1, ..., 20 is 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 0, 3, 3, 3, 1, 1, 1, 1, 0, 4.",
+      "lean_statement_sha256": "ef174ca8c535163bd07d0a648e443159101c26f5fc744bd30acf5fa9295ca760",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "aux_move_sum",
+      "is_main": false,
+      "lean_theorem": "OctalGameTwelve.Move.sum_lt",
+      "informal_statement": "For every natural number k with 0 < k and all lists P, Q of natural numbers with `Move k P Q`, the sum of Q is less than the sum of P.",
+      "lean_statement_sha256": "d4bfc175e4d931a79433bd3a3bded72d69fda062ab994347b1548766af07cf87",
+      "role": "helper",
+      "nonvacuous_witness": "OctalGameTwelve.Move.sum_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.Form.eval",
+      "justification": "Form.eval f k = f.a * k - f.c is only invoked by symRuns70_characterization_sharp (at k >= 23 and k = 22), and every Form in symRuns70 has c <= a (with (0, 0) having c = 0), so f.c <= f.a * k for all k >= 1 and truncation cannot occur in any theorem.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.G",
+      "justification": "Both Nat subtractions (n - k + 1 and n - k - a) lie strictly inside the branch 0 < k and k <= n with a in List.range (n - k + 1) (so a <= n - k), preventing any underflow.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.G.eq_def",
+      "justification": "Kernel defining equation of G; both Nat subtractions are guarded by 0 < k and k <= n with a in List.range (n - k + 1) (a <= n - k), so neither can underflow.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.G_eq_two_of_mem_Ico",
+      "justification": "Guarded by 2 <= k, ensuring 3 * k >= 6 >= 1, so 3 * k - 1 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.G_three_mul_sub_one",
+      "justification": "Guarded by 1 <= k, ensuring 3 * k >= 3 >= 1, so 3 * k - 1 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.Move",
+      "justification": "Static hit on Move.split; constructor hypotheses hn : k <= n and ha : a <= n - k guarantee neither n - k nor n - k - a ever truncates.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.Move.rec",
+      "justification": "Eliminator for Move, inheriting n - k and n - k - a directly from Move.split under explicit guards k <= n and a <= n - k.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.Move.split",
+      "justification": "Explicit constructor hypotheses hn : k <= n and ha : a <= n - k rule out underflow in both n - k and n - k - a.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one",
+      "justification": "Guarded by 2 <= k, ensuring 3 * k >= 6 >= 1, so all occurrences of 3 * k - 1 are exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.first_val_16_all_k_ge_5",
+      "justification": "Guarded by 5 <= k, ensuring 40 * k >= 200 >= 10, so both occurrences of 40 * k - 10 are exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.first_val_16_fails_k2_k3_k4",
+      "justification": "Concrete ground subtractions 40 * 2 - 10 = 70, 40 * 3 - 10 = 110, and 40 * 4 - 10 = 150; none truncates.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.first_val_8_all_k_ge_3",
+      "justification": "Guarded by 3 <= k, ensuring 20 * k >= 60 >= 5, so both occurrences of 20 * k - 5 are exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.first_val_8_fails_k2",
+      "justification": "Concrete ground subtraction 20 * 2 - 5 = 35; exact with no truncation.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkampTwelve",
+      "justification": "Every pair (alpha, beta) in flammenkampPairs satisfies beta < alpha, so alpha * k > beta for all k >= 1, and every theorem calling flammenkampTwelve uses k >= 2.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkamp_fails_k2",
+      "justification": "Concrete ground subtraction 69 * 2 - 19 = 119 (and all entries of flammenkampTwelve 2) are exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkamp_fails_k3",
+      "justification": "Concrete ground subtraction 69 * 3 - 19 = 188 (and all entries of flammenkampTwelve 3) are exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkamp_first_twelve_losing_list",
+      "justification": "Guarded by 4 <= k, ensuring 69 * k >= 276 >= 18, so 69 * k - 18 = (69 * k - 19) + 1 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkamp_twelve_losing_lengths",
+      "justification": "Guarded by 4 <= k, ensuring 69 * k >= 276 >= 19, so 69 * k - 19 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.flammenkamp_twelve_losing_positions",
+      "justification": "Guarded by 4 <= k, ensuring 69 * k >= 276 >= 19, so 69 * k - 19 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "OctalGameTwelve.instDecidableEqAffForm.decEq",
+      "justification": "Standard compiler-derived DecidableEq helper scoped to the OctalGameTwelve.instDecidableEqAffForm instance namespace; does not shadow any mathematical predicate or alter any theorem statement.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OctalGameTwelve.lem_candidate_parity",
+      "justification": "Divisor is nonzero constant 2, and conjunct 1 ((n - k) % 2 = 1) forces n - k to be odd (>= 1), so both n - k - 1 and n - k + 1 are even and Nat division by 2 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OctalGameTwelve.lem_candidate_parity",
+      "justification": "Standard Nat remainder modulo positive constant 2, expressing exact oddness of n - k.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.lem_candidate_parity",
+      "justification": "k <= n guards n - k, (n - k) % 2 = 1 forces n - k >= 1 guarding n - k - 1, and 1 <= e guards both 2 * e - 1 and e - 1; no subtraction can truncate.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OctalGameTwelve.lem_candidate_parity_isLosing",
+      "justification": "Divisor is nonzero constant 2, and conjunct 1 ((n - k) % 2 = 1) forces n - k to be odd (>= 1), so both n - k - 1 and n - k + 1 are even and Nat division by 2 is exact.",
+      "blocking": false
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OctalGameTwelve.lem_candidate_parity_isLosing",
+      "justification": "Standard Nat remainder modulo positive constant 2, expressing exact oddness of n - k.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.lem_candidate_parity_isLosing",
+      "justification": "k <= n guards n - k, (n - k) % 2 = 1 forces n - k >= 1 guarding n - k - 1, and 1 <= e guards both 2 * e - 1 and e - 1; no subtraction can truncate.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OctalGameTwelve.orderThresh",
+      "justification": "Int division (p.b - q.b) / (q.a - p.a) is guarded by p.a < q.a and q.b <= p.b, ensuring denominator q.a - p.a >= 1 > 0 and numerator p.b - q.b >= 0, so Int.ediv equals exact floor division with no division by zero.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.orderThresh",
+      "justification": "Int.toNat is applied only inside p.a < q.a and q.b <= p.b, where (p.b - q.b) / (q.a - p.a) >= 0 in Z, so Int.toNat never clamps a negative integer.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.symBlockStep",
+      "justification": "Static-only false positive on let loB : AffForm := <(c : Z) - 1, 0>, which performs exact Z subtraction after Nat.cast (hence not flagged by the kernel extractor); moreover symRunAlgo invokes symBlockStep only for c = m + 1 >= 1.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OctalGameTwelve.thm_threshold_bound",
+      "justification": "Nat floor division M / 2 has nonzero divisor 2 and satisfies T <= floor(M / 2) <-> 2 * T <= M and floor(M / 2) < k <-> M < 2 * k for natural numbers T, k, matching both Notation and exact rational M / 2 in both inequalities.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OctalGameTwelve.thm_threshold_bound",
+      "justification": "All three occurrences of 2 * k - 1 sit under 2 <= k, ensuring 2 * k >= 4 >= 1, so no subtraction truncates.",
+      "blocking": false
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "OctalGameTwelve.Move",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "The list keeps zero-length remainders and the relation permits sum-preserving splits for k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "| split {pre suf : List ℕ} {n a : ℕ} (hn : k ≤ n) (ha : a ≤ n - k) :\n      Move k (pre ++ n :: suf) (pre ++ a :: (n - k - a) :: suf)"
+      ],
+      "fidelity": "qualified",
+      "notes": "Arbitrary prefix and suffix allow a move in any row. For k > 0 empty remainders are inert and every move removes exactly k pins."
+    },
+    {
+      "decl": "OctalGameTwelve.Move.split",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "Both remainders are retained, with 0 ≤ a ≤ n − k and k ≤ n, including k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "| split {pre suf : List ℕ} {n a : ℕ} (hn : k ≤ n) (ha : a ≤ n - k) :\n      Move k (pre ++ n :: suf) (pre ++ a :: (n - k - a) :: suf)"
+      ],
+      "fidelity": "qualified",
+      "notes": "Choosing a enumerates every placement of the deleted block, including both end cuts and total removal."
+    },
+    {
+      "decl": "OctalGameTwelve.flammenkampTwelve",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "Natural subtraction clamps at zero when an offset exceeds the product, in particular at k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "def flammenkampTwelve (k : ℕ) : List ℕ :=\n  flammenkampPairs.map fun p => p.1 * k - p.2"
+      ],
+      "fidelity": "qualified",
+      "notes": "Each listed offset is smaller than its positive slope. Evaluation agrees with integer subtraction throughout the claimed game range."
+    },
+    {
+      "decl": "OctalGameTwelve.flammenkampPairs",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The twelve ordered natural coefficient pairs agree term by term with the ledger and produce the twelve expressions in project.description."
+    },
+    {
+      "decl": "OctalGameTwelve.G",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "The total function assigns zero for zero removal and for rows shorter than k."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "if _h : 0 < k ∧ k ≤ n then\n    mex ((List.range (n - k + 1)).attach.map fun ⟨a, _ha⟩ =>\n      G k a ^^^ G k (n - k - a))\n  else 0"
+      ],
+      "fidelity": "qualified",
+      "notes": "The range includes both endpoints. Each move contributes the XOR of precisely its two residual values, independently of the twelve formulas."
+    },
+    {
+      "decl": "OctalGameTwelve.mex",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The empty list has mex zero. Among length + 1 candidates some value is absent, even with duplicates. Defs.lean proves minimality and nonmembership in mex_eq_iff."
+    },
+    {
+      "decl": "OctalGameTwelve.mexAux",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "Search stops on exhausted fuel without checking membership."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "| 0 => m\n  | fuel + 1 => if m ∈ s then mexAux s (m + 1) fuel else m"
+      ],
+      "fidelity": "qualified",
+      "notes": "At zero fuel the current candidate may still be present. The mex wrapper supplies sufficient fuel."
+    },
+    {
+      "decl": "OctalGameTwelve.IsLosing",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "Every singleton counts as losing at k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "IsLosingPos k [n]",
+        "¬ IsWinningPos k P",
+        "IsWinningPosAux k P.sum P rfl",
+        "if _hk : 0 < k then\n      ∃ Q, ∃ _hmove : Move k P Q, ¬ IsWinningPosAux k Q.sum Q rfl\n    else False"
+      ],
+      "fidelity": "qualified",
+      "notes": "The singleton constructor specializes play to one row of any natural length."
+    },
+    {
+      "decl": "OctalGameTwelve.IsLosingPos",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "All positions count as losing at k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "¬ IsWinningPos k P",
+        "IsWinningPosAux k P.sum P rfl",
+        "if _hk : 0 < k then\n      ∃ Q, ∃ _hmove : Move k P Q, ¬ IsWinningPosAux k Q.sum Q rfl\n    else False"
+      ],
+      "fidelity": "qualified",
+      "notes": "Negation gives normal-play loss and is defined wholly from moves. The positive-k SG theorem supplies its connection to xorSum."
+    },
+    {
+      "decl": "OctalGameTwelve.IsWinningPos",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "Winning is constantly false at k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "IsWinningPosAux k P.sum P rfl",
+        "if _hk : 0 < k then\n      ∃ Q, ∃ _hmove : Move k P Q, ¬ IsWinningPosAux k Q.sum Q rfl\n    else False"
+      ],
+      "fidelity": "qualified",
+      "notes": "Instantiating m with P.sum covers every finite list, including the empty position."
+    },
+    {
+      "decl": "OctalGameTwelve.IsWinningPosAux",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "The winning predicate returns False at k = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "if _hk : 0 < k then\n      ∃ Q, ∃ _hmove : Move k P Q, ¬ IsWinningPosAux k Q.sum Q rfl\n    else False"
+      ],
+      "fidelity": "qualified",
+      "notes": "The equality P.sum = m indexes recursion. Move.sum_lt supplies strict descent on each positive-k move."
+    },
+    {
+      "decl": "OctalGameTwelve.SymRun",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [
+        "The fixed certificate represents closed intervals with natural subtractive endpoints."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "A symbolic inclusive run `[l(k), r(k)]` of constant Sprague–Grundy value `val`.",
+        "structure SymRun where\n  l : Form\n  r : Form\n  val : ℕ",
+        "def Form.eval (f : Form) (k : ℕ) : ℕ := f.a * k - f.c"
+      ],
+      "fidelity": "qualified",
+      "notes": "Both endpoint inequalities in the sharp theorem are weak. A singleton run therefore represents one length."
+    },
+    {
+      "decl": "OctalGameTwelve.Form",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [
+        "This representation models a*k − c using natural coefficients and natural subtraction."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "Affine form `a * k - c` (pure `Nat` representation, valid when `c ≤ a * k`).",
+        "structure Form where\n  a : ℕ\n  c : ℕ"
+      ],
+      "fidelity": "qualified",
+      "notes": "The fixed table uses nonnegative slopes and subtractive offsets. All 350 literal endpoints satisfy c ≤ a, ensuring exact evaluation already at k ≥ 1."
+    },
+    {
+      "decl": "OctalGameTwelve.Form.eval",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [
+        "Evaluation uses truncated natural subtraction."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "def Form.eval (f : Form) (k : ℕ) : ℕ := f.a * k - f.c"
+      ],
+      "fidelity": "qualified",
+      "notes": "For arbitrary forms evaluation can return zero where the integer expression is negative. The concrete table stays in range."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [
+        "Agreement with the fixed table is asserted for k ≥ 23 and n < 70k."
+      ],
+      "stated_in": [
+        "theorem",
+        "project.description"
+      ],
+      "restriction_excerpts": [
+        "∀ k, 23 ≤ k → ∀ n < 70 * k, ∀ u ∈ symRuns70,",
+        "For every k >= 23 the Sprague-Grundy values below 70k follow"
+      ],
+      "fidelity": "exact",
+      "notes": "Flattening concatenates all eleven chunks. The sharp theorem gives pointwise soundness on each run and exhibits a mismatch at (22,1539). SymbolicCert.lean supplies the separate coverage statement."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70Blocks",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The literal list orders B0 through B10 exactly once. Flattening preserves the order of endpoints and values."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B10",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 161–175 match the library literal, including both endpoints. Their first and last nim-values are 3 and 18."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B9",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 145–160 match the library literal, including both endpoints. Their first and last nim-values are 18 and 7."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B8",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 129–144 match the library literal, including both endpoints. Their first and last nim-values are 15 and 15."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B7",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 113–128 match the library literal, including both endpoints. Their first and last nim-values are 16 and 1."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B6",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 97–112 match the library literal, including both endpoints. Their first and last nim-values are 3 and 6."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B5",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 81–96 match the library literal, including both endpoints. Their first and last nim-values are 0 and 6."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B4",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 65–80 match the library literal, including both endpoints. Their first and last nim-values are 5 and 1."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B3",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 49–64 match the library literal, including both endpoints. Their first and last nim-values are 0 and 2."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B2",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 33–48 match the library literal, including both endpoints. Their first and last nim-values are 7 and 4."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B1",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 17–32 match the library literal, including both endpoints. Their first and last nim-values are 0 and 9."
+    },
+    {
+      "decl": "OctalGameTwelve.symRuns70B0",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (the 175-run table) and thm_runs_sharp; SymbolicCert.lean, symRuns70 and exists_symRuns70.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Certificate entries 1–16 match the library literal, including both endpoints. Their first and last nim-values are 0 and 5."
+    },
+    {
+      "decl": "OctalGameTwelve.xorSum",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Notation (minimum excluded value, Grundy values, moves, nim-sums and Flammenkamp lengths); README.md, Theorem 1 and Sprague–Grundy theorem.",
+      "restrictions": [
+        "At k = 0 all row contributions and hence every positional sum are zero."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "| [] => 0\n  | n :: rest => G k n ^^^ xorSum k rest",
+        "if _h : 0 < k ∧ k ≤ n then\n    mex ((List.range (n - k + 1)).attach.map fun ⟨a, _ha⟩ =>\n      G k a ^^^ G k (n - k - a))\n  else 0"
+      ],
+      "fidelity": "qualified",
+      "notes": "The empty-list identity and the XOR fold include every row. G k 0 = 0 makes a retained empty remainder harmless for positive k."
+    },
+    {
+      "decl": "OctalGameTwelve.AlgRun",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "Runs represent half-open intervals with signed affine endpoints."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "A symbolic half-open run `[lo, hi)` of constant Sprague–Grundy value `val`.",
+        "structure AlgRun where\n  lo : AffForm\n  hi : AffForm\n  val : ℕ"
+      ],
+      "fidelity": "qualified",
+      "notes": "The soundness statement checks the lower endpoint weakly and upper endpoint strictly after evaluation in ℤ. The structure alone permits arbitrary endpoints."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The pair (a,b) ranges over ℤ². Negative offsets and negative slopes are representable. The final-breakpoint invariant is a theorem about outputs."
+    },
+    {
+      "decl": "OctalGameTwelve.runBreakpoints",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "The breakpoint encoding of a contiguous list keeps all lower endpoints and just the final upper endpoint."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "of a contiguous run list",
+        "| [] => []\n  | [r] => [r.lo, r.hi]\n  | r :: rs => r.lo :: runBreakpoints rs"
+      ],
+      "fidelity": "qualified",
+      "notes": "The empty input gives no endpoints. On a contiguous nonempty list each omitted interior upper endpoint equals the following lower one."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.eval",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Evaluates a*k+b entirely in ℤ for any integer k. Natural game inputs embed without rounding."
+    },
+    {
+      "decl": "OctalGameTwelve.symRunAlgo",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "Positive horizons initialize or extend the game intervals. The zero horizon returns an empty list and threshold zero."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "| 0 => ([], 0)\n  | 1 => ([⟨⟨0, 0⟩, ⟨1, 0⟩, 0⟩], 0)\n  | m + 2 =>\n    let (prevRuns, prevT) := symRunAlgo (m + 1)\n    symBlockStep (m + 1) prevRuns prevT"
+      ],
+      "fidelity": "qualified",
+      "notes": "The successor step takes the actual previous runs and threshold. Lemma 4 proves soundness for every positive horizon once k exceeds the returned threshold."
+    },
+    {
+      "decl": "OctalGameTwelve.symBlockStep",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "Extension of the covered range describes a positive block index c and an existing run list for the preceding range."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "One block step `c ≥ 1` of the symbolic-interval algorithm, extending coverage from `[0, c*k)`\nto `[0, (c + 1)*k)`"
+      ],
+      "fidelity": "qualified",
+      "notes": "Clipping, sorted events, mex, shift and merge extend the existing block. The returned maximum includes the old threshold and all three new threshold groups."
+    },
+    {
+      "decl": "OctalGameTwelve.runsThresh",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Aggregates directed thresholds for every lower/upper endpoint pair, including the final run. Empty runs list contributes zero."
+    },
+    {
+      "decl": "OctalGameTwelve.orderThresh",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "The directed quotient is evaluated only for increasing slope and nonincreasing offset, with zero returned otherwise."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "if p.a < q.a ∧ q.b ≤ p.b then\n    Int.toNat ((p.b - q.b) / (q.a - p.a))\n  else 0"
+      ],
+      "fidelity": "qualified",
+      "notes": "Under the guard the numerator is nonnegative and the denominator positive. Strictly exceeding the floor ensures strict evaluated order in the crossing case."
+    },
+    {
+      "decl": "OctalGameTwelve.mergeRuns",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "Geometric merging assumes neighboring runs meet. The merge test checks their labels alone."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "if r.val = r'.val then ⟨r.lo, r'.hi, r.val⟩ :: rest",
+        "| r :: rs => pushMerge r (mergeRuns rs)"
+      ],
+      "fidelity": "qualified",
+      "notes": "A right fold coalesces consecutive stretches of equal labels. RunsContig is maintained in SymbolicAlgo.lean."
+    },
+    {
+      "decl": "OctalGameTwelve.pushMerge",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "Geometric merging assumes neighboring runs meet. The merge test checks their labels alone."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "if r.val = r'.val then ⟨r.lo, r'.hi, r.val⟩ :: rest"
+      ],
+      "fidelity": "qualified",
+      "notes": "With a gap, equal labels could fill uncovered lengths. The generated run list is contiguous by the block construction."
+    },
+    {
+      "decl": "OctalGameTwelve.buildPieces",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "The interval construction takes consecutive sorted events."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "Convert consecutive sorted event positions into shifted runs"
+      ],
+      "fidelity": "qualified",
+      "notes": "For each consecutive pair the lower event selects the active values, then both endpoints shift by one slope unit. A short event list yields no piece."
+    },
+    {
+      "decl": "OctalGameTwelve.activeVals",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The filter uses s ≤ q < t, so the right endpoint is excluded. Repeated active labels do not affect mex."
+    },
+    {
+      "decl": "OctalGameTwelve.instDecidableLt",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The anonymous strict-order instance delegates to decision procedures for exactly the disjunction defining AffForm.lt."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.lt",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The strict relation first compares signed slopes, then offsets at a tie. Event order at a given k is justified separately above the threshold."
+    },
+    {
+      "decl": "OctalGameTwelve.instDecidableLe",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The weak-order instance preserves the equal-slope and equal-offset case."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.le",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Weak lexicographic order includes identical forms and uses the offset tie-break on equal slopes."
+    },
+    {
+      "decl": "OctalGameTwelve.SymSeg",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "A pair of signed endpoints and one natural XOR label represents a clipped segment. activeVals implements its half-open membership."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.shift",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Increasing the slope by one adds k after evaluation, undoing the removal of k pins at the block step."
+    },
+    {
+      "decl": "OctalGameTwelve.boundaryEventThresh",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Includes each event’s comparisons with both block boundaries, taking the maximum with the thresholds for the tail."
+    },
+    {
+      "decl": "OctalGameTwelve.cmpThresh",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Orients a distinct pair by lexicographic order before taking the directed threshold. Equal forms return zero."
+    },
+    {
+      "decl": "OctalGameTwelve.chainThresh",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Takes the maximum directed threshold for successive pairs, with zero for fewer than two entries. The caller passes sorted events."
+    },
+    {
+      "decl": "OctalGameTwelve.sortDedupAff",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Recursive insertion into the sorted tail orders and deduplicates an arbitrary list of event forms."
+    },
+    {
+      "decl": "OctalGameTwelve.insertAff",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [
+        "The insertion contract takes a strictly sorted deduplicated list."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "Insert `p` into a strictly `AffForm.lt`-sorted deduplicated list."
+      ],
+      "fidelity": "qualified",
+      "notes": "A comparison inserts before a larger head, leaves an equal head in place, or recurses into the tail. sortDedupAff supplies the required input order."
+    },
+    {
+      "decl": "OctalGameTwelve.instDecidableEqAffForm",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "DecidableEq is derived for two integer fields. Equality means identity of both coefficients."
+    },
+    {
+      "decl": "OctalGameTwelve.instDecidableEqAffForm.decEq",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The derived method decides coefficient equality. Sanity.lean calls the generated name on equal and distinct pairs."
+    },
+    {
+      "decl": "OctalGameTwelve.runPairs",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The recursion pairs each head with itself and all later entries. This covers all index pairs up to reversal, which preserves interval addition and XOR."
+    },
+    {
+      "decl": "OctalGameTwelve.clipPairs",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Visits every supplied pair and retains every surviving segment. Rejected pairs still contribute their comparison thresholds."
+    },
+    {
+      "decl": "OctalGameTwelve.clipPair",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The integer upper endpoint is hi₁+hi₂−1 for a half-open sum. The code clips against both block boundaries, keeps the XOR label, and records thresholds on both exit paths."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.subOne",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Decreases the signed offset by one and preserves slope. This gives the exclusive upper endpoint of the sum of two nonempty integer intervals."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.add",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Adds both signed coordinates, so evaluation gives the sum of the two endpoint values."
+    },
+    {
+      "decl": "OctalGameTwelve.AffForm.phi",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, Notation (affine forms, symbolic runs and the symbolic-interval algorithm), lem_soundness and thm_threshold; SymbolicAlgo.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Computes the integer a+2b. The lower bound in Theorem 5 applies to non-origin breakpoints of the final runs."
+    }
+  ],
+  "discipline": "pure-math",
+  "shipped_source_files": 15
+}

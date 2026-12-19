@@ -1,4 +1,4 @@
-name = "octal-game-twelve-losing-lengths"
+name = "octal_game_twelve"
 version = "0.1.0"
 defaultTargets = ["OctalGameTwelve", "Challenge", "Solution"]
 
@@ -8,7 +8,7 @@ relaxedAutoImplicit = false
 
 [[require]]
 name = "mathlib"
-git = "https://github.com/leanprover-community/mathlib4.git"
+scope = "leanprover-community"
 rev = "v4.35.0"
 
 [[lean_lib]]
@@ -16,6 +16,8 @@ name = "OctalGameTwelve"
 
 [[lean_lib]]
 name = "Challenge"
+roots = ["Challenge"]
 
 [[lean_lib]]
 name = "Solution"
+roots = ["Solution"]

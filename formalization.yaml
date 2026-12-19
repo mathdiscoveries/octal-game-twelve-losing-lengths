@@ -2,21 +2,22 @@
 version: "v0.4"
 
 project:
-  name: "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4"
+  name: "Flammenkamp's Twelve Losing Lengths in the Octal Game .0^(k-1)7 for Every k >= 4"
   description: >-
-    Unconditional pure-kernel Lean 4 (v4.35.0) + Mathlib formalization proving
-    Achim Flammenkamp's twelve losing-length conjecture for the normal-play octal
-    games .0^(k-1)7: for every integer k >= 4, the first twelve nontrivial losing
-    lengths n >= k are 3k-1, 5k-1, 9k-3, 13k-5, 17k-5, 21k-7, 29k-9, 33k-11,
-    41k-11, 49k-13, 65k-19, and 69k-19, while the twelve-length law fails at
-    k = 2 and k = 3. The development proves the full normal-play Sprague-Grundy
-    equivalence, pairs a reflected 175-run symbolic certificate valid for every
-    k >= 23 (sharp: fails at k = 22) with 21 reflected concrete certificates for
-    2 <= k <= 22, includes the hand proof for 3k-1 (k >= 2), and proves the
-    first-occurrence companion laws for nimbers 8 (20k-5, k >= 3) and 16
-    (40k-10, k >= 5). Companion paper (2/6 main results pure-kernel Lean 4,
-    3/6 written theory, 1/6 cert + partial Lean; Conjecture 7 open):
-    https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths.
+    Lean 4 + Mathlib formalization of Flammenkamp's conjecture on the octal
+    game .0^(k-1)7 (removing k adjacent pins from a row). For every k >= 4 the
+    first twelve losing lengths n >= k are 3k-1, 5k-1, 9k-3, 13k-5, 17k-5,
+    21k-7, 29k-9, 33k-11, 41k-11, 49k-13, 65k-19 and 69k-19 (Theorem 1). For
+    every k >= 23, Sprague-Grundy values below 70k follow one 175-run pattern
+    (failing at k = 22); the twelve-length law fails at k = 2, 3. Also proves
+    3k-1 is the first losing length among n >= k for k >= 2 (Proposition 2),
+    candidate parity (Lemma 3), soundness of the all-k symbolic-interval
+    algorithm (Lemma 4), threshold bound T(M) <= M/2 (Theorem 5), the
+    Sprague-Grundy theorem, and first occurrences of 8 and 16. Main results:
+    5 of 6 in pure-kernel Lean 4, all 5 selected for Palomar comparison;
+    Proposition 6 partly in Lean; Conjecture 7 open. AI systems generated and
+    checked this work. No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/octal-game-twelve-losing-lengths
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -25,7 +26,7 @@ project:
 
 classification:
   arxiv: ["math.CO"]
-  msc2020: ["91A46", "05A15", "68W30", "68V20"]
+  msc2020: ["91A46", "05A15", "68W30"]
 
 sources:
   - title: "Flammenkamp's Twelve Losing Lengths in .0^(k-1)7 for Every k >= 4"
@@ -37,22 +38,105 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion Draft 2 preprint. Pure-kernel Lean 4 proves 2 of 6 main results
-      completely (Theorem 1 settling Flammenkamp's conjecture for all k >= 4 and
-      k = 2, 3 failures; Proposition 2 hand proof for 3k-1) plus companions 8 and
-      16 of Proposition 6 (896 audited declarations, 21 compared theorems, zero
-      sorry, zero native_decide, standard axioms only). Generated and checked by
-      AI systems built and directed by Tyler B. Hughes. No human
-      mathematician has yet refereed the proof.
+      The companion paper. Of its 6 proved main results, Theorem 1,
+      Proposition 2, Lemma 3, Lemma 4 and Theorem 5 are proved in
+      pure-kernel Lean 4 and compared in this package. Proposition 6 is
+      partly in Lean (the first occurrences of 8 and 16 are compared here);
+      its values 32, 64 and 128 rest on the computation in the companion
+      archive, and part 2 rests on
+      archived sweeps. Conjecture 7 is open.
+      Logged prior-work searches (litsearch gate runs across OEIS, arXiv,
+      zbMATH, OpenAlex, Semantic Scholar and Stack Exchange; CORE
+      2026-11-20; Google Scholar 2026-11-22) did not find a prior proof of
+      the twelve-length law for all k >= 4. AI systems generated and checked
+      this work. No human mathematician has yet refereed the proof.
   - title: "Sprague-Grundy Values of Octal Games"
     authors:
       - "Achim Flammenkamp"
     id: "https://wwwhomes.uni-bielefeld.de/achim/octal.html"
     type: other
-    location: "https://wwwhomes.uni-bielefeld.de/achim/octal.html"
+    location: "https://wwwhomes.uni-bielefeld.de/achim/octal.html (fetched 2026-11-30)"
     relationship: background
-    author_endorsement: n/a
-    note: "Achim Flammenkamp's octal-games table (2026) poses the conjecture listing the exact twelve P-positions of the octal game .0^(k-1)7 for all k >= 4, proved here in pure-kernel Lean 4."
+    author_endorsement: not-contacted
+    note: >-
+      States the twelve-length conjecture for .0^(k-1)7 in the text after
+      Table 4, confirmed there numerically for all 3 < k < 32, and tabulates
+      the first positions 20k-5 (k > 2) and 40k-10 (k > 4) of the values 8
+      and 16.
+  - title: "The G-values of various games"
+    authors:
+      - "Richard K. Guy"
+      - "Cedric A. B. Smith"
+    id: "https://doi.org/10.1017/S0305004100031509"
+    type: paper
+    location: "Mathematical Proceedings of the Cambridge Philosophical Society 52 (1956), 514-526"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Origin of octal-game notation; cited as standard background (not read)."
+  - title: "Partition games"
+    authors:
+      - "Antoine Dailly"
+      - "Eric Duchene"
+      - "Urban Larsson"
+      - "Gabrielle Paris"
+    id: "https://arxiv.org/abs/1803.02621"
+    type: paper
+    location: "Discrete Applied Mathematics 285 (2020), 509-525; doi:10.1016/j.dam.2020.05.032"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Nim-sequence laws valid for whole families of cut-sets of the game CUT."
+  - title: "Winning Ways for Your Mathematical Plays"
+    authors:
+      - "Elwyn R. Berlekamp"
+      - "John H. Conway"
+      - "Richard K. Guy"
+    id: "https://doi.org/10.1201/9780429487330"
+    type: book
+    location: "CRC Press (2018 reprint of 2nd ed., 2001)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Standard background reference for octal notation and impartial normal play (not read)."
+  - title: "Combinatorial Game Theory"
+    authors:
+      - "Aaron Siegel"
+    id: "https://doi.org/10.1090/gsm/146"
+    type: book
+    location: "Graduate Studies in Mathematics 146, AMS (2013)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Standard background reference for impartial games and the Sprague-Grundy theorem (not read)."
+  - title: "Taking-and-merging games as rewrite games"
+    authors:
+      - "Éric Duchêne"
+      - "Victor Marsault"
+      - "Aline Parreau"
+      - "Michel Rigo"
+    id: "https://doi.org/10.23638/DMTCS-22-4-5"
+    type: paper
+    location: "Discrete Mathematics & Theoretical Computer Science 22 (2020), no. 4, article 5200; arXiv:1902.07011"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Taking-and-merging games where removing a factor joins the two sides (open-access text read)."
+  - title: "The arithmetic-periodicity of CUT for C = {1, 2c}"
+    authors:
+      - "Paul Ellis"
+      - "Thotsaporn Aek Thanatipanonda"
+    id: "https://doi.org/10.1016/j.dam.2022.08.027"
+    type: paper
+    location: "Discrete Applied Mathematics 322 (2022), 391-403; arXiv:2203.02457"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Uniform arithmetic-periodic nim-sequence law across the infinite family C = {1, 2c} (open-access text read)."
+  - title: "Compound Node-Kayles on paths"
+    authors:
+      - "Adrien Guignard"
+      - "Éric Sopena"
+    id: "https://doi.org/10.1016/j.tcs.2008.12.053"
+    type: paper
+    location: "Theoretical Computer Science 410 (2009), 2033-2044; arXiv:0806.3033"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compound Node-Kayles rules on paths (open-access text read)."
   - title: "Nimber sequences of Node-Kayles games"
     authors:
       - "Sierra Brown"
@@ -63,181 +147,220 @@ sources:
       - "Sean Rainville"
       - "Riley Waechter"
       - "Tony W. H. Wong"
-    id: "https://cs.uwaterloo.ca/journals/JIS/VOL23/Wong/wong25.html"
+    id: "https://cs.uwaterloo.ca/journals/JIS/VOL23/Wong/wong24.pdf"
     type: paper
-    location: "https://cs.uwaterloo.ca/journals/JIS/VOL23/Wong/wong25.html"
+    location: "Journal of Integer Sequences 23 (2020), Article 20.3.5; Zbl 1437.91109"
     relationship: background
-    author_endorsement: n/a
-    note: "Brown et al. (2020), J. Integer Seq. 23, Art. 20.3.5 (citing OEIS A071426 and A071441), study Node-Kayles on powers of paths, an equivalent formulation of .0^(k-1)7."
-  - title: "Partition games"
+    author_endorsement: not-contacted
+    note: "Matches Node-Kayles on the square and cube of a path with .11337 and .1113337 (open-access text read)."
+  - title: "A ruler regularity in hexadecimal games"
     authors:
-      - "Antoine Dailly"
-      - "Éric Duchêne"
-      - "Urban Larsson"
-      - "Gabrielle Paris"
-    id: "https://doi.org/10.1016/j.dam.2020.05.032"
+      - "J. P. Grossmann"
+      - "Richard J. Nowakowski"
+    id: "https://library.slmath.org/books/Book63/files/131104-Nowakowski.pdf"
     type: paper
-    location: "https://doi.org/10.1016/j.dam.2020.05.032"
+    location: "Games of No Chance 4, MSRI Publications 63 (2015), 115-128; Zbl 1380.91045"
     relationship: background
-    author_endorsement: n/a
-    note: "Dailly, Duchêne, Larsson, and Paris (2020), Discrete Appl. Math. 285, 509-525 (DOI 10.1016/j.dam.2020.05.032; arXiv:1803.02621), establish parametric laws for partition-game families."
-  - title: "Winning Ways for Your Mathematical Plays"
-    authors:
-      - "Elwyn R. Berlekamp"
-      - "John H. Conway"
-      - "Richard K. Guy"
-    id: "https://doi.org/10.1201/9780429487330"
-    type: book
-    location: "https://doi.org/10.1201/9780429487330"
-    relationship: background
-    author_endorsement: n/a
-    note: "Berlekamp, Conway, and Guy (2nd ed., 2001; CRC Press 2018, DOI 10.1201/9780429487330), standard reference for octal-game notation and Sprague-Grundy theory (print edition not read in full)."
-  - title: "The arithmetic-periodicity of CUT for C = {1, 2c}"
-    authors:
-      - "Paul Ellis"
-      - "Thotsaporn Aek Thanatipanonda"
-    id: "https://doi.org/10.1016/j.dam.2022.08.027"
-    type: paper
-    location: "https://doi.org/10.1016/j.dam.2022.08.027"
-    relationship: background
-    author_endorsement: n/a
-    note: "Ellis and Thanatipanonda (2022), Discrete Appl. Math. 322, 391-403 (DOI 10.1016/j.dam.2022.08.027; arXiv:2203.02457), prove arithmetic-periodicity for parametric CUT games."
+    author_endorsement: not-contacted
+    note: "Ruler regularity in hexadecimal games (open-access text read)."
 
 related_formalizations: []
 
 status:
   scope: >-
-    Proves all 21 compared theorems unconditionally in pure-kernel Lean 4.35 +
-    Mathlib (0 sorry, 0 native_decide, standard axioms propext, Classical.choice,
-    Quot.sound only; 896 audited declarations across OctalGameTwelve): complete
-    Sprague-Grundy normal-play equivalence, elementary hand proof for 3k-1
-    (k >= 2), Flammenkamp's twelve losing lengths for every k >= 4 (and all
-    n < 70k for k >= 6), failures at k = 2 and k = 3, exact 13th losing lengths
-    at k = 4 and k = 5, and first-occurrence companions 8 (20k-5, k >= 3) and
-    16 (40k-10, k >= 5). General written theory (Lemmas 3-4, Theorem 5) and
-    larger companions/13th-14th forms remain outside Lean.
+    Pure-kernel Lean 4.35 + Mathlib formalization (zero sorry outside
+    Challenge.lean, zero native_decide, standard axioms only). Selects 25
+    theorems for Palomar comparison in Challenge.lean / Solution.lean /
+    comparator.json: Theorem 1
+    (flammenkamp_twelve_losing_lengths and companions, the sharp 175-run
+    pattern for k >= 23, the failures at k = 2, 3, and the thirteenth
+    losing lengths at k = 4, 5), Proposition 2
+    (first_losing_length_eq_three_mul_sub_one and the run lemmas), Lemma 3
+    (lem_candidate_parity, lem_candidate_parity_isLosing), Lemma 4
+    (lem_symbolic_soundness), Theorem 5 (thm_threshold_bound), the
+    Sprague-Grundy theorem for .0^(k-1)7, the Lean part of Proposition 6
+    (first occurrences of 8 and 16) and the k = 4 values G_4(0..20). The
+    rest of Proposition 6 rests on computations and archived sweeps in the
+    companion archive;
+    Conjecture 7 is open.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
 
 automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agent pipeline built and directed by Tyler B. Hughes"
-      tool_setup: "Autonomous Lean 4 formalizer, reflected symbolic/concrete verifier builder, and blind cross-family Anthropic statement-fidelity auditor."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
-        hardware: "local machine"
-      prompting_notes: "Statement-first pure-kernel Lean 4 formalization of Flammenkamp's twelve losing-length conjecture."
+        hardware: "local machine and Google Cloud VMs"
+      prompting_notes: "Statement-first pure-kernel Lean 4 formalization; the 175-run pattern is checked by a kernel-verified symbolic certificate checker."
   spend_usd: "not tracked"
-  notes: "Generated and mechanically checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: >-
-    Companions 32, 64, 128 and 13th/14th losing forms in Proposition 6 remain in
-    recompute.py and archived sweeps, and the general arbitrary-M written theory
-    (Lemma 3, Lemma 4, Theorem 5) is proved in writing rather than Lean 4;
-    Theorem 1 (all k >= 4 plus k = 2, 3 failures), Proposition 2 (3k-1 hand
-    proof), and companions 8 and 16 of Proposition 6 are proved unconditionally
-    in pure-kernel Lean 4.
+    None on the 25 compared theorems. G is defined by well-founded recursion
+    with the mex of the nim-sums over all splits. IsLosingPos is the
+    normal-play losing predicate on multi-row positions (lists of row
+    lengths), defined from the move relation independently of G;
+    IsLosing k n is IsLosingPos k [n], and isLosing_iff_G_eq_zero
+    connects it to G. Lemma 4 and Theorem 5 are stated for the executable algorithm
+    symRunAlgo over affine forms, whose recorded threshold T(M) maximizes
+    the order thresholds of the comparisons it performs. The values 32,
+    64 and 128 and part 2 of Proposition 6 (archived sweeps) are outside
+    the compared statements, and Conjecture 7 is open. Scope notes:
+    part 1 of Theorem 5 is stated for the breakpoints of the final run list
+    runBreakpoints (symRunAlgo M).1 for each M, not for every intermediate
+    breakpoint the algorithm generates; symRuns70_characterization_sharp
+    asserts that G agrees with each of the 175 runs on [0, 70k) for k >= 23
+    and fails at k = 22, not that the runs partition [0, 70k); and
+    prop_beyond_block69_consequences is conditional on a hypothesis about
+    block 69 and is not compared.
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "Independent blind cross-family Anthropic statement-fidelity auditor and referee"
+  status: unchecked
+  reviewers: []
   notes: >-
-    Statement fidelity audited blind cross-family (Anthropic auditor, Google
-    formalizer; 2/2 Lean main claims EXACT). Mechanical checking via Lean 4.35
-    and Palomar preflight. No human mathematician has yet refereed the proof.
+    Mechanically checked via lake build, the Lean 4.35 kernel, and
+    OctalGameTwelve/Verify.lean (zero sorry, zero native_decide, standard
+    axioms only across Solution.lean proofs and the library theorems
+    queried there; Challenge.lean holds intentional sorry placeholders).
+    comparator.json configures the 25 selected theorems for Palomar
+    Comparator checking of Solution.lean against Challenge.lean; the
+    bundled receipt records only a local specification comparison, and
+    no Palomar Comparator result is part of this package. No human mathematician has yet refereed the
+    proof.
 
 alignment:
   namespace: "OctalGameTwelve"
   statements:
-    - source: "Compared theorem isLosingPos_iff_xorSum_eq_zero"
-      lean: "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem isLosing_iff_G_eq_zero"
-      lean: "OctalGameTwelve.isLosing_iff_G_eq_zero"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem flammenkampTwelve_strictlyIncreasing"
-      lean: "OctalGameTwelve.flammenkampTwelve_strictlyIncreasing"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem G_of_lt"
-      lean: "OctalGameTwelve.G_of_lt"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem G_eq_one_of_mem_Ico"
-      lean: "OctalGameTwelve.G_eq_one_of_mem_Ico"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem G_eq_two_of_mem_Ico"
-      lean: "OctalGameTwelve.G_eq_two_of_mem_Ico"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem G_three_mul_sub_one"
-      lean: "OctalGameTwelve.G_three_mul_sub_one"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem first_losing_length_eq_three_mul_sub_one"
-      lean: "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem flammenkamp_losing_below_70k_of_ge_6"
-      lean: "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem flammenkamp_twelve_losing_lengths"
+    - source: "Theorem 1: the first twelve losing lengths for every k >= 4"
       lean: "OctalGameTwelve.flammenkamp_twelve_losing_lengths"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem flammenkamp_twelve_losing_positions"
+      note: "G k n = 0 iff n is one of the twelve forms, for k >= 4 and k <= n <= 69k - 19."
+    - source: "Theorem 1 (normal-play form)"
       lean: "OctalGameTwelve.flammenkamp_twelve_losing_positions"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem flammenkamp_first_twelve_losing_list"
+      note: "The same law for the normal-play losing predicate IsLosing."
+    - source: "Theorem 1 (ordered list)"
       lean: "OctalGameTwelve.flammenkamp_first_twelve_losing_list"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem thirteenth_losing_k4"
-      lean: "OctalGameTwelve.thirteenth_losing_k4"
+      note: "The ordered losing lengths in [k, 69k - 19] are exactly the twelve forms."
+    - source: "Theorem 1 (below 70k, k >= 6)"
+      lean: "OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem thirteenth_losing_k5"
-      lean: "OctalGameTwelve.thirteenth_losing_k5"
+      note: "For k >= 6 the twelve forms are the only losing lengths in [k, 70k)."
+    - source: "Theorem 1 (sharp 175-run pattern)"
+      lean: "OctalGameTwelve.symRuns70_characterization_sharp"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem k4_values_0_to_20"
-      lean: "OctalGameTwelve.k4_values_0_to_20"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem flammenkamp_fails_k2"
+      note: "The 175-run pattern holds on [0, 70k) for every k >= 23 and fails at k = 22, n = 1539."
+    - source: "Theorem 1 (failure at k = 2)"
       lean: "OctalGameTwelve.flammenkamp_fails_k2"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem flammenkamp_fails_k3"
+      note: "The k = 2 losing lengths begin 5, 9, 15 and the twelve-length law fails."
+    - source: "Theorem 1 (failure at k = 3)"
       lean: "OctalGameTwelve.flammenkamp_fails_k3"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem first_val_8_all_k_ge_3"
+      note: "The k = 3 losing lengths begin 8, 14, 24 and the twelve-length law fails."
+    - source: "Section 4.1: further losing length at k = 4"
+      lean: "OctalGameTwelve.thirteenth_losing_k4"
+      module: "Challenge"
+      status: proved
+      note: "At k = 4 the thirteenth losing length is 259."
+    - source: "Section 4.1: further losing length at k = 5"
+      lean: "OctalGameTwelve.thirteenth_losing_k5"
+      module: "Challenge"
+      status: proved
+      note: "At k = 5 the thirteenth losing length is 328."
+    - source: "Proposition 2: G_k = 0 on [0, k)"
+      lean: "OctalGameTwelve.G_of_lt"
+      module: "Challenge"
+      status: proved
+      note: "G k n = 0 for n < k."
+    - source: "Proposition 2: G_k = 1 on [k, 2k)"
+      lean: "OctalGameTwelve.G_eq_one_of_mem_Ico"
+      module: "Challenge"
+      status: proved
+      note: "G k n = 1 for k >= 1 and k <= n < 2k."
+    - source: "Proposition 2: G_k = 2 on [2k, 3k - 1)"
+      lean: "OctalGameTwelve.G_eq_two_of_mem_Ico"
+      module: "Challenge"
+      status: proved
+      note: "G k n = 2 for k >= 2 and 2k <= n < 3k - 1."
+    - source: "Proposition 2: G_k(3k - 1) = 0"
+      lean: "OctalGameTwelve.G_three_mul_sub_one"
+      module: "Challenge"
+      status: proved
+      note: "G k (3k - 1) = 0 for every k >= 1."
+    - source: "Proposition 2: 3k - 1 is the first losing length among n >= k"
+      lean: "OctalGameTwelve.first_losing_length_eq_three_mul_sub_one"
+      module: "Challenge"
+      status: proved
+      note: "For k >= 2, 3k - 1 is the smallest losing length n >= k."
+    - source: "Lemma 3: candidate parity"
+      lean: "OctalGameTwelve.lem_candidate_parity"
+      module: "Challenge"
+      status: proved
+      note: "For k >= 2 every losing length n >= k satisfies (n - k) % 2 = 1, G k ((n - k - 1) / 2) != G k ((n - k + 1) / 2), and n = 2e - 1 + k for a run breakpoint e >= 1 with G k e != G k (e - 1)."
+    - source: "Lemma 3 (normal-play form)"
+      lean: "OctalGameTwelve.lem_candidate_parity_isLosing"
+      module: "Challenge"
+      status: proved
+      note: "The same lemma for the normal-play losing predicate IsLosing."
+    - source: "Lemma 4: soundness of symbolic-interval evaluation"
+      lean: "OctalGameTwelve.lem_symbolic_soundness"
+      module: "Challenge"
+      status: proved
+      note: "For k > T(M) the breakpoints of symRunAlgo M start at (0, 0), end at (M, 0) and strictly increase at k, every run agrees with G k on its interval, and the runs cover [0, Mk). Contiguity of consecutive runs is proved separately in the library (symRunAlgo_core) and is not part of the compared statement."
+    - source: "Theorem 5: breakpoint invariant and half-range bound"
+      lean: "OctalGameTwelve.thm_threshold_bound"
+      module: "Challenge"
+      status: proved
+      note: "For M >= 1, every non-origin breakpoint (a, b) of the final run list (symRunAlgo M).1 satisfies b <= 0 and a + 2b >= 1 (the origin (0, 0) has a + 2b = 0); T(M) <= M/2; exact on [0, (2k-1)k) for k >= 2."
+    - source: "Section 2: Sprague-Grundy theorem for multi-row positions"
+      lean: "OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero"
+      module: "Challenge"
+      status: proved
+      note: "A multi-row position is losing iff the nim-sum of its G values is 0."
+    - source: "Section 2: Sprague-Grundy theorem for one row"
+      lean: "OctalGameTwelve.isLosing_iff_G_eq_zero"
+      module: "Challenge"
+      status: proved
+      note: "A single row of n pins is losing iff G k n = 0."
+    - source: "Proposition 6, part 1: first occurrence of 8"
       lean: "OctalGameTwelve.first_val_8_all_k_ge_3"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem first_val_8_fails_k2"
+      note: "For k >= 3 the first n with G k n = 8 is 20k - 5."
+    - source: "Proposition 6, part 1: 20k - 5 fails at k = 2"
       lean: "OctalGameTwelve.first_val_8_fails_k2"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem first_val_16_all_k_ge_5"
+      note: "At k = 2 the first n with G 2 n = 8 is 69, not 35."
+    - source: "Proposition 6, part 1: first occurrence of 16"
       lean: "OctalGameTwelve.first_val_16_all_k_ge_5"
       module: "Challenge"
       status: proved
-    - source: "Compared theorem first_val_16_fails_k3_k4"
-      lean: "OctalGameTwelve.first_val_16_fails_k3_k4"
+      note: "For k >= 5 the first n with G k n = 16 is 40k - 10."
+    - source: "Proposition 6, part 1: 40k - 10 fails at k = 2, 3, 4"
+      lean: "OctalGameTwelve.first_val_16_fails_k2_k3_k4"
       module: "Challenge"
       status: proved
+      note: "G k (40k - 10) is not 16 for k = 2, 3, 4."
+    - source: "Section 2, worked example (k = 4): G_4(0..20)"
+      lean: "OctalGameTwelve.k4_values_0_to_20"
+      module: "Challenge"
+      status: proved
+      note: "Exact values of G 4 n for n = 0..20."
 
 acknowledgements: "Built on Lean 4 and Mathlib."

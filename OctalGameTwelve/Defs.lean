@@ -114,62 +114,31 @@ theorem mex_eq_iff (s : List ℕ) (v : ℕ) :
 
 /-! ## Section 2: Sprague–Grundy Function `G k n` of `.0^(k-1)7` -/
 
-/-- Fuelled Sprague–Grundy recurrence for `.0^(k-1)7` (structural recursion on `fuel`). -/
-def G_aux (k : ℕ) : ℕ → ℕ → ℕ
-  | 0, _ => 0
-  | fuel + 1, n =>
-    if 0 < k ∧ k ≤ n then
-      mex ((List.range (n - k + 1)).map fun a =>
-        G_aux k fuel a ^^^ G_aux k fuel (n - k - a))
-    else 0
-
 /-- Sprague–Grundy (nim) value `G k n` of a single row of `n` pins in the octal game `.0^(k-1)7`
 (each move removes `k` adjacent pins, leaving two rows of lengths `a` and `n - k - a`). -/
-def G (k n : ℕ) : ℕ := G_aux k (n + 1) n
-
-theorem G_aux_eq_of_lt (k : ℕ) :
-    ∀ n fuel₁ fuel₂, n < fuel₁ → n < fuel₂ → G_aux k fuel₁ n = G_aux k fuel₂ n := by
-  intro n
-  induction n using Nat.strong_induction_on with
-  | h n ih =>
-    intro fuel₁ fuel₂ h1 h2
-    rcases fuel₁ with _ | f₁
-    · omega
-    rcases fuel₂ with _ | f₂
-    · omega
-    simp only [G_aux]
-    split_ifs with hkn
-    · congr 1
-      apply List.map_congr_left
-      intro a ha
-      have ha_le : a ≤ n - k := by have := List.mem_range.mp ha; omega
-      have ha_lt : a < n := by omega
-      have hb_lt : n - k - a < n := by omega
-      rw [ih a ha_lt f₁ f₂ (by omega) (by omega),
-          ih (n - k - a) hb_lt f₁ f₂ (by omega) (by omega)]
-    · rfl
+def G (k n : ℕ) : ℕ :=
+  if _h : 0 < k ∧ k ≤ n then
+    mex ((List.range (n - k + 1)).attach.map fun ⟨a, _ha⟩ =>
+      G k a ^^^ G k (n - k - a))
+  else 0
+termination_by n
+decreasing_by
+  · have := List.mem_range.mp _ha; omega
+  · have := List.mem_range.mp _ha; omega
 
 theorem G_zero_k (n : ℕ) : G 0 n = 0 := by
-  simp [G, G_aux]
+  rw [G]
+  simp
 
 theorem G_of_lt {k n : ℕ} (h : n < k) : G k n = 0 := by
+  rw [G]
   have hnot : ¬ (0 < k ∧ k ≤ n) := by omega
-  simp [G, G_aux, hnot]
+  simp [hnot]
 
 theorem G_eq_mex {k n : ℕ} (hk : 0 < k) (hn : k ≤ n) :
     G k n = mex ((List.range (n - k + 1)).map fun a => G k a ^^^ G k (n - k - a)) := by
-  have hstep : G k n = mex ((List.range (n - k + 1)).map fun a =>
-      G_aux k n a ^^^ G_aux k n (n - k - a)) := by
-    unfold G
-    simp only [G_aux, hk, hn, and_self, ↓reduceIte]
-  rw [hstep]
-  congr 1
-  apply List.map_congr_left
-  intro a ha
-  have ha_le : a ≤ n - k := by have := List.mem_range.mp ha; omega
-  unfold G
-  rw [G_aux_eq_of_lt k a n (a + 1) (by omega) (by omega),
-      G_aux_eq_of_lt k (n - k - a) n (n - k - a + 1) (by omega) (by omega)]
+  rw [G]
+  simp [hk, hn]
 
 theorem G_eq_iff {k n v : ℕ} (hk : 0 < k) (hn : k ≤ n) :
     G k n = v ↔
@@ -226,14 +195,20 @@ theorem Move.sum_lt {k : ℕ} {P Q : List ℕ} (hk : 0 < k) (h : Move k P Q) :
     simp only [List.sum_append, List.sum_cons]
     omega
 
-/-- Auxiliary fuel-indexed definition of normal-play winning positions. -/
-def IsWinningPosAux (k : ℕ) : ℕ → List ℕ → Prop
-  | 0, _ => False
-  | fuel + 1, P => 0 < k ∧ ∃ Q, Move k P Q ∧ ¬ IsWinningPosAux k fuel Q
+/-- Auxiliary well-founded definition of normal-play winning positions (indexed by total pins). -/
+def IsWinningPosAux (k : ℕ) : (m : ℕ) → (P : List ℕ) → P.sum = m → Prop
+  | _, P, _hm =>
+    if _hk : 0 < k then
+      ∃ Q, ∃ _hmove : Move k P Q, ¬ IsWinningPosAux k Q.sum Q rfl
+    else False
+termination_by m => m
+decreasing_by
+  subst _hm
+  exact Move.sum_lt _hk _hmove
 
 /-- Normal-play winning position (N-position): the player to move has a move to a losing position. -/
 def IsWinningPos (k : ℕ) (P : List ℕ) : Prop :=
-  IsWinningPosAux k (P.sum + 1) P
+  IsWinningPosAux k P.sum P rfl
 
 /-- Normal-play losing position (P-position): every legal move leads to a winning position. -/
 def IsLosingPos (k : ℕ) (P : List ℕ) : Prop :=
@@ -243,41 +218,12 @@ def IsLosingPos (k : ℕ) (P : List ℕ) : Prop :=
 def IsLosing (k n : ℕ) : Prop :=
   IsLosingPos k [n]
 
-theorem isWinningPosAux_iff_of_lt (k : ℕ) :
-    ∀ m (P : List ℕ), P.sum = m → ∀ fuel₁ fuel₂, m < fuel₁ → m < fuel₂ →
-      (IsWinningPosAux k fuel₁ P ↔ IsWinningPosAux k fuel₂ P) := by
-  intro m
-  induction m using Nat.strong_induction_on with
-  | h m ih =>
-    intro P hP fuel₁ fuel₂ h1 h2
-    rcases fuel₁ with _ | f₁
-    · omega
-    rcases fuel₂ with _ | f₂
-    · omega
-    simp only [IsWinningPosAux]
-    constructor
-    · rintro ⟨hk, Q, hmove, hnot⟩
-      refine ⟨hk, Q, hmove, fun h => hnot ?_⟩
-      have hlt : Q.sum < m := hP ▸ Move.sum_lt hk hmove
-      exact (ih Q.sum hlt Q rfl f₁ f₂ (by omega) (by omega)).mpr h
-    · rintro ⟨hk, Q, hmove, hnot⟩
-      refine ⟨hk, Q, hmove, fun h => hnot ?_⟩
-      have hlt : Q.sum < m := hP ▸ Move.sum_lt hk hmove
-      exact (ih Q.sum hlt Q rfl f₁ f₂ (by omega) (by omega)).mp h
-
 theorem isWinningPos_iff {k : ℕ} (hk : 0 < k) (P : List ℕ) :
     IsWinningPos k P ↔ ∃ Q, Move k P Q ∧ IsLosingPos k Q := by
   unfold IsWinningPos IsLosingPos
-  simp only [IsWinningPosAux, hk, true_and]
-  constructor
-  · rintro ⟨Q, hmove, hnot⟩
-    refine ⟨Q, hmove, fun h => hnot ?_⟩
-    have hlt := Move.sum_lt hk hmove
-    exact (isWinningPosAux_iff_of_lt k Q.sum Q rfl P.sum (Q.sum + 1) hlt (by omega)).mpr h
-  · rintro ⟨Q, hmove, hnot⟩
-    refine ⟨Q, hmove, fun h => hnot ?_⟩
-    have hlt := Move.sum_lt hk hmove
-    exact (isWinningPosAux_iff_of_lt k Q.sum Q rfl P.sum (Q.sum + 1) hlt (by omega)).mp h
+  rw [IsWinningPosAux]
+  simp only [hk, ↓reduceDIte, exists_prop]
+  rfl
 
 theorem isLosingPos_iff {k : ℕ} (hk : 0 < k) (P : List ℕ) :
     IsLosingPos k P ↔ ∀ Q, Move k P Q → IsWinningPos k Q := by

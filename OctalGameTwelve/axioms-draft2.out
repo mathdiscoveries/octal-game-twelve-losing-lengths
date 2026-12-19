@@ -1,0 +1,917 @@
+'OctalGameTwelve.mexAux_ge' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.mexAux_le' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.lt_mexAux_mem' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.mexAux_not_mem_or_eq' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.lt_mex_mem' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.mex_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.mex_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_zero_k' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.G_of_lt' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.G_eq_mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.nat_xor_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.G_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.Move.sum_lt' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.isWinningPos_iff' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.isLosingPos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.xorSum_append' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.xorSum_move' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.xor_lt_of_testBit_log2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.exists_split_testBit_xorSum' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.isLosingPos_iff_xorSum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.isLosing_iff_G_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkampTwelve_length' does not depend on any axioms
+'OctalGameTwelve.flammenkampTwelve_eq' does not depend on any axioms
+'OctalGameTwelve.flammenkampTwelve_strictlyIncreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkampTwelve_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_one_of_mem_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_two_of_mem_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_three_mul_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_losing_length_eq_three_mul_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.runs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.xorBit_le_one' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.xor5_lt_32' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.xorBit_eq_testBit' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.xor5_eq_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.BTree.replicate_hasDepth' depends on axioms: [propext]
+'OctalGameTwelve.BTree.modify_hasDepth' depends on axioms: [propext]
+'OctalGameTwelve.BTree.get_replicate' does not depend on any axioms
+'OctalGameTwelve.BTree.get_modify_self' depends on axioms: [propext]
+'OctalGameTwelve.BTree.get_modify_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.BTree.get_modify_prop' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.buildRunTreeAux_mem' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.buildRunTree_mem' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkConcretePartAux_props' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.buildConcreteBuckets_hasDepth' depends on axioms: [propext]
+'OctalGameTwelve.buildConcreteBuckets_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.buildConcreteBuckets_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteDisjoint_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperRow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperAux_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteChain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteRunWits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteLowerAux_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.concrete_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.concrete_first_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.concrete_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.Form.wf_le' depends on axioms: [propext]
+'OctalGameTwelve.Form.le_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.Form.lt_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.Form.addK_wf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.Form.addK_eval' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.Form.succ_wf' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.Form.succ_eval' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkSymPartAux_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.buildSymBuckets_hasDepth' depends on axioms: [propext]
+'OctalGameTwelve.buildSymBuckets_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.buildSymBuckets_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymDisjoint_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkSymUpperRow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymUpperAux_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymChain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymRunWits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymLowerAux_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.sym_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.sym_first_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.BTree.allLeaves_get' depends on axioms: [propext]
+'OctalGameTwelve.getBlockRun_mem' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkSortedIntervalsC_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkConcreteBucketsContain_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkConcretePartBlock_append' depends on axioms: [propext]
+'OctalGameTwelve.checkConcretePartBlocksAux_sound' depends on axioms: [propext]
+'OctalGameTwelve.checkConcretePartBlocks_sound' depends on axioms: [propext]
+'OctalGameTwelve.checkConcreteChainB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteRunWitsB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteLowerBlockB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteLowerBlocksB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperRow_sound'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperBlockRow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperBlock_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteUpperBlocks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkConcreteBlocksB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.concreteBlocks_zero_iff' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.concreteBlocks_first_val' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.concreteBlocks_eval_eq' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkSortedIntervalsS_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymBucketsContain_sound' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.checkSymPartBlock_append' depends on axioms: [propext]
+'OctalGameTwelve.checkSymPartBlocksAux_sound' depends on axioms: [propext]
+'OctalGameTwelve.checkSymPartBlocks_sound' depends on axioms: [propext]
+'OctalGameTwelve.checkSymChainB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymRunWitsB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymLowerBlockB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymLowerBlocksB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymUpperRow_sound'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymUpperBlockRow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymUpperBlock_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymUpperBlocks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.checkSymBlocksB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.symBlocks_zero_iff' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.symBlocks_first_val' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.flammenkampForms_eval' does not depend on any axioms
+'OctalGameTwelve.symRuns70_length' depends on axioms: [propext]
+'OctalGameTwelve.symPart70_valid' does not depend on any axioms
+'OctalGameTwelve.symBkt70_sorted' does not depend on any axioms
+'OctalGameTwelve.symBkt70_contain' does not depend on any axioms
+'OctalGameTwelve.symLow70_b0' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b1' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b2' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b3' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b4' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b5' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b6' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b7' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b8' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b9' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_b10' depends on axioms: [propext]
+'OctalGameTwelve.symLow70_valid' depends on axioms: [propext]
+'OctalGameTwelve.symUp70_b0' does not depend on any axioms
+'OctalGameTwelve.symUp70_b1' does not depend on any axioms
+'OctalGameTwelve.symUp70_b2' does not depend on any axioms
+'OctalGameTwelve.symUp70_b3' does not depend on any axioms
+'OctalGameTwelve.symUp70_b4' does not depend on any axioms
+'OctalGameTwelve.symUp70_b5' does not depend on any axioms
+'OctalGameTwelve.symUp70_b6' does not depend on any axioms
+'OctalGameTwelve.symUp70_b7' does not depend on any axioms
+'OctalGameTwelve.symUp70_b8' does not depend on any axioms
+'OctalGameTwelve.symUp70_b9' does not depend on any axioms
+'OctalGameTwelve.symUp70_b10' does not depend on any axioms
+'OctalGameTwelve.symUp70_valid' depends on axioms: [propext]
+'OctalGameTwelve.symRuns70_zeros_valid' does not depend on any axioms
+'OctalGameTwelve.symRuns70_first8_valid' does not depend on any axioms
+'OctalGameTwelve.symRuns70_first16_valid' does not depend on any axioms
+'OctalGameTwelve.G_eq_symRuns70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.exists_symRuns70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_of_ge_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_of_ge_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_of_ge_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK2_valid' does not depend on any axioms
+'OctalGameTwelve.bktK2_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK2_contain' does not depend on any axioms
+'OctalGameTwelve.lowK2_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK2_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK2_b0' does not depend on any axioms
+'OctalGameTwelve.upK2_b1' does not depend on any axioms
+'OctalGameTwelve.upK2_b2' does not depend on any axioms
+'OctalGameTwelve.upK2_b3' does not depend on any axioms
+'OctalGameTwelve.upK2_b4' does not depend on any axioms
+'OctalGameTwelve.upK2_b5' does not depend on any axioms
+'OctalGameTwelve.upK2_b6' does not depend on any axioms
+'OctalGameTwelve.upK2_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK2_check' does not depend on any axioms
+'OctalGameTwelve.first8K2_check' does not depend on any axioms
+'OctalGameTwelve.evalK2_25_check' does not depend on any axioms
+'OctalGameTwelve.evalK2_35_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k2_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k2_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK3_valid' does not depend on any axioms
+'OctalGameTwelve.bktK3_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK3_contain' does not depend on any axioms
+'OctalGameTwelve.lowK3_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK3_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK3_b0' does not depend on any axioms
+'OctalGameTwelve.upK3_b1' does not depend on any axioms
+'OctalGameTwelve.upK3_b2' does not depend on any axioms
+'OctalGameTwelve.upK3_b3' does not depend on any axioms
+'OctalGameTwelve.upK3_b4' does not depend on any axioms
+'OctalGameTwelve.upK3_b5' does not depend on any axioms
+'OctalGameTwelve.upK3_b6' does not depend on any axioms
+'OctalGameTwelve.upK3_b7' does not depend on any axioms
+'OctalGameTwelve.upK3_b8' does not depend on any axioms
+'OctalGameTwelve.upK3_b9' does not depend on any axioms
+'OctalGameTwelve.upK3_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK3_check' does not depend on any axioms
+'OctalGameTwelve.first8K3_check' does not depend on any axioms
+'OctalGameTwelve.evalK3_32_check' does not depend on any axioms
+'OctalGameTwelve.evalK3_110_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k3_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k3_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK4_valid' does not depend on any axioms
+'OctalGameTwelve.bktK4_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK4_contain' does not depend on any axioms
+'OctalGameTwelve.lowK4_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK4_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK4_b0' does not depend on any axioms
+'OctalGameTwelve.upK4_b1' does not depend on any axioms
+'OctalGameTwelve.upK4_b2' does not depend on any axioms
+'OctalGameTwelve.upK4_b3' does not depend on any axioms
+'OctalGameTwelve.upK4_b4' does not depend on any axioms
+'OctalGameTwelve.upK4_b5' does not depend on any axioms
+'OctalGameTwelve.upK4_b6' does not depend on any axioms
+'OctalGameTwelve.upK4_b7' does not depend on any axioms
+'OctalGameTwelve.upK4_b8' does not depend on any axioms
+'OctalGameTwelve.upK4_b9' does not depend on any axioms
+'OctalGameTwelve.upK4_b10' does not depend on any axioms
+'OctalGameTwelve.upK4_b11' does not depend on any axioms
+'OctalGameTwelve.upK4_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK4_check' does not depend on any axioms
+'OctalGameTwelve.zerosK4_279_check' does not depend on any axioms
+'OctalGameTwelve.first8K4_check' does not depend on any axioms
+'OctalGameTwelve.evalK4_150_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_zero_iff_k4_below_280' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k4_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_k4_values_0_to_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK5_valid' does not depend on any axioms
+'OctalGameTwelve.bktK5_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK5_contain' does not depend on any axioms
+'OctalGameTwelve.lowK5_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK5_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK5_b0' does not depend on any axioms
+'OctalGameTwelve.upK5_b1' does not depend on any axioms
+'OctalGameTwelve.upK5_b2' does not depend on any axioms
+'OctalGameTwelve.upK5_b3' does not depend on any axioms
+'OctalGameTwelve.upK5_b4' does not depend on any axioms
+'OctalGameTwelve.upK5_b5' does not depend on any axioms
+'OctalGameTwelve.upK5_b6' does not depend on any axioms
+'OctalGameTwelve.upK5_b7' does not depend on any axioms
+'OctalGameTwelve.upK5_b8' does not depend on any axioms
+'OctalGameTwelve.upK5_b9' does not depend on any axioms
+'OctalGameTwelve.upK5_b10' does not depend on any axioms
+'OctalGameTwelve.upK5_b11' does not depend on any axioms
+'OctalGameTwelve.upK5_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK5_check' does not depend on any axioms
+'OctalGameTwelve.zerosK5_349_check' does not depend on any axioms
+'OctalGameTwelve.first8K5_check' does not depend on any axioms
+'OctalGameTwelve.first16K5_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.G_eq_zero_iff_k5_below_350' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK6_valid' does not depend on any axioms
+'OctalGameTwelve.bktK6_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK6_contain' does not depend on any axioms
+'OctalGameTwelve.lowK6_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK6_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK6_b0' does not depend on any axioms
+'OctalGameTwelve.upK6_b1' does not depend on any axioms
+'OctalGameTwelve.upK6_b2' does not depend on any axioms
+'OctalGameTwelve.upK6_b3' does not depend on any axioms
+'OctalGameTwelve.upK6_b4' does not depend on any axioms
+'OctalGameTwelve.upK6_b5' does not depend on any axioms
+'OctalGameTwelve.upK6_b6' does not depend on any axioms
+'OctalGameTwelve.upK6_b7' does not depend on any axioms
+'OctalGameTwelve.upK6_b8' does not depend on any axioms
+'OctalGameTwelve.upK6_b9' does not depend on any axioms
+'OctalGameTwelve.upK6_b10' does not depend on any axioms
+'OctalGameTwelve.upK6_b11' does not depend on any axioms
+'OctalGameTwelve.upK6_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK6_check' does not depend on any axioms
+'OctalGameTwelve.first8K6_check' does not depend on any axioms
+'OctalGameTwelve.first16K6_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK7_valid' does not depend on any axioms
+'OctalGameTwelve.bktK7_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK7_contain' does not depend on any axioms
+'OctalGameTwelve.lowK7_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK7_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK7_b0' does not depend on any axioms
+'OctalGameTwelve.upK7_b1' does not depend on any axioms
+'OctalGameTwelve.upK7_b2' does not depend on any axioms
+'OctalGameTwelve.upK7_b3' does not depend on any axioms
+'OctalGameTwelve.upK7_b4' does not depend on any axioms
+'OctalGameTwelve.upK7_b5' does not depend on any axioms
+'OctalGameTwelve.upK7_b6' does not depend on any axioms
+'OctalGameTwelve.upK7_b7' does not depend on any axioms
+'OctalGameTwelve.upK7_b8' does not depend on any axioms
+'OctalGameTwelve.upK7_b9' does not depend on any axioms
+'OctalGameTwelve.upK7_b10' does not depend on any axioms
+'OctalGameTwelve.upK7_b11' does not depend on any axioms
+'OctalGameTwelve.upK7_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK7_check' does not depend on any axioms
+'OctalGameTwelve.first8K7_check' does not depend on any axioms
+'OctalGameTwelve.first16K7_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK8_valid' does not depend on any axioms
+'OctalGameTwelve.bktK8_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK8_contain' does not depend on any axioms
+'OctalGameTwelve.lowK8_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK8_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK8_b0' does not depend on any axioms
+'OctalGameTwelve.upK8_b1' does not depend on any axioms
+'OctalGameTwelve.upK8_b2' does not depend on any axioms
+'OctalGameTwelve.upK8_b3' does not depend on any axioms
+'OctalGameTwelve.upK8_b4' does not depend on any axioms
+'OctalGameTwelve.upK8_b5' does not depend on any axioms
+'OctalGameTwelve.upK8_b6' does not depend on any axioms
+'OctalGameTwelve.upK8_b7' does not depend on any axioms
+'OctalGameTwelve.upK8_b8' does not depend on any axioms
+'OctalGameTwelve.upK8_b9' does not depend on any axioms
+'OctalGameTwelve.upK8_b10' does not depend on any axioms
+'OctalGameTwelve.upK8_b11' does not depend on any axioms
+'OctalGameTwelve.upK8_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK8_check' does not depend on any axioms
+'OctalGameTwelve.first8K8_check' does not depend on any axioms
+'OctalGameTwelve.first16K8_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK9_valid' does not depend on any axioms
+'OctalGameTwelve.bktK9_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK9_contain' does not depend on any axioms
+'OctalGameTwelve.lowK9_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK9_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK9_b0' does not depend on any axioms
+'OctalGameTwelve.upK9_b1' does not depend on any axioms
+'OctalGameTwelve.upK9_b2' does not depend on any axioms
+'OctalGameTwelve.upK9_b3' does not depend on any axioms
+'OctalGameTwelve.upK9_b4' does not depend on any axioms
+'OctalGameTwelve.upK9_b5' does not depend on any axioms
+'OctalGameTwelve.upK9_b6' does not depend on any axioms
+'OctalGameTwelve.upK9_b7' does not depend on any axioms
+'OctalGameTwelve.upK9_b8' does not depend on any axioms
+'OctalGameTwelve.upK9_b9' does not depend on any axioms
+'OctalGameTwelve.upK9_b10' does not depend on any axioms
+'OctalGameTwelve.upK9_b11' does not depend on any axioms
+'OctalGameTwelve.upK9_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK9_check' does not depend on any axioms
+'OctalGameTwelve.first8K9_check' does not depend on any axioms
+'OctalGameTwelve.first16K9_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK10_valid' does not depend on any axioms
+'OctalGameTwelve.bktK10_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK10_contain' does not depend on any axioms
+'OctalGameTwelve.lowK10_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK10_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK10_b0' does not depend on any axioms
+'OctalGameTwelve.upK10_b1' does not depend on any axioms
+'OctalGameTwelve.upK10_b2' does not depend on any axioms
+'OctalGameTwelve.upK10_b3' does not depend on any axioms
+'OctalGameTwelve.upK10_b4' does not depend on any axioms
+'OctalGameTwelve.upK10_b5' does not depend on any axioms
+'OctalGameTwelve.upK10_b6' does not depend on any axioms
+'OctalGameTwelve.upK10_b7' does not depend on any axioms
+'OctalGameTwelve.upK10_b8' does not depend on any axioms
+'OctalGameTwelve.upK10_b9' does not depend on any axioms
+'OctalGameTwelve.upK10_b10' does not depend on any axioms
+'OctalGameTwelve.upK10_b11' does not depend on any axioms
+'OctalGameTwelve.upK10_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK10_check' does not depend on any axioms
+'OctalGameTwelve.first8K10_check' does not depend on any axioms
+'OctalGameTwelve.first16K10_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK11_valid' does not depend on any axioms
+'OctalGameTwelve.bktK11_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK11_contain' does not depend on any axioms
+'OctalGameTwelve.lowK11_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK11_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK11_b0' does not depend on any axioms
+'OctalGameTwelve.upK11_b1' does not depend on any axioms
+'OctalGameTwelve.upK11_b2' does not depend on any axioms
+'OctalGameTwelve.upK11_b3' does not depend on any axioms
+'OctalGameTwelve.upK11_b4' does not depend on any axioms
+'OctalGameTwelve.upK11_b5' does not depend on any axioms
+'OctalGameTwelve.upK11_b6' does not depend on any axioms
+'OctalGameTwelve.upK11_b7' does not depend on any axioms
+'OctalGameTwelve.upK11_b8' does not depend on any axioms
+'OctalGameTwelve.upK11_b9' does not depend on any axioms
+'OctalGameTwelve.upK11_b10' does not depend on any axioms
+'OctalGameTwelve.upK11_b11' does not depend on any axioms
+'OctalGameTwelve.upK11_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK11_check' does not depend on any axioms
+'OctalGameTwelve.first8K11_check' does not depend on any axioms
+'OctalGameTwelve.first16K11_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK12_valid' does not depend on any axioms
+'OctalGameTwelve.bktK12_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK12_contain' does not depend on any axioms
+'OctalGameTwelve.lowK12_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK12_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK12_b0' does not depend on any axioms
+'OctalGameTwelve.upK12_b1' does not depend on any axioms
+'OctalGameTwelve.upK12_b2' does not depend on any axioms
+'OctalGameTwelve.upK12_b3' does not depend on any axioms
+'OctalGameTwelve.upK12_b4' does not depend on any axioms
+'OctalGameTwelve.upK12_b5' does not depend on any axioms
+'OctalGameTwelve.upK12_b6' does not depend on any axioms
+'OctalGameTwelve.upK12_b7' does not depend on any axioms
+'OctalGameTwelve.upK12_b8' does not depend on any axioms
+'OctalGameTwelve.upK12_b9' does not depend on any axioms
+'OctalGameTwelve.upK12_b10' does not depend on any axioms
+'OctalGameTwelve.upK12_b11' does not depend on any axioms
+'OctalGameTwelve.upK12_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK12_check' does not depend on any axioms
+'OctalGameTwelve.first8K12_check' does not depend on any axioms
+'OctalGameTwelve.first16K12_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK13_valid' does not depend on any axioms
+'OctalGameTwelve.bktK13_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK13_contain' does not depend on any axioms
+'OctalGameTwelve.lowK13_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK13_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK13_b0' does not depend on any axioms
+'OctalGameTwelve.upK13_b1' does not depend on any axioms
+'OctalGameTwelve.upK13_b2' does not depend on any axioms
+'OctalGameTwelve.upK13_b3' does not depend on any axioms
+'OctalGameTwelve.upK13_b4' does not depend on any axioms
+'OctalGameTwelve.upK13_b5' does not depend on any axioms
+'OctalGameTwelve.upK13_b6' does not depend on any axioms
+'OctalGameTwelve.upK13_b7' does not depend on any axioms
+'OctalGameTwelve.upK13_b8' does not depend on any axioms
+'OctalGameTwelve.upK13_b9' does not depend on any axioms
+'OctalGameTwelve.upK13_b10' does not depend on any axioms
+'OctalGameTwelve.upK13_b11' does not depend on any axioms
+'OctalGameTwelve.upK13_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK13_check' does not depend on any axioms
+'OctalGameTwelve.first8K13_check' does not depend on any axioms
+'OctalGameTwelve.first16K13_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK14_valid' does not depend on any axioms
+'OctalGameTwelve.bktK14_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK14_contain' does not depend on any axioms
+'OctalGameTwelve.lowK14_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK14_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK14_b0' does not depend on any axioms
+'OctalGameTwelve.upK14_b1' does not depend on any axioms
+'OctalGameTwelve.upK14_b2' does not depend on any axioms
+'OctalGameTwelve.upK14_b3' does not depend on any axioms
+'OctalGameTwelve.upK14_b4' does not depend on any axioms
+'OctalGameTwelve.upK14_b5' does not depend on any axioms
+'OctalGameTwelve.upK14_b6' does not depend on any axioms
+'OctalGameTwelve.upK14_b7' does not depend on any axioms
+'OctalGameTwelve.upK14_b8' does not depend on any axioms
+'OctalGameTwelve.upK14_b9' does not depend on any axioms
+'OctalGameTwelve.upK14_b10' does not depend on any axioms
+'OctalGameTwelve.upK14_b11' does not depend on any axioms
+'OctalGameTwelve.upK14_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK14_check' does not depend on any axioms
+'OctalGameTwelve.first8K14_check' does not depend on any axioms
+'OctalGameTwelve.first16K14_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK15_valid' does not depend on any axioms
+'OctalGameTwelve.bktK15_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK15_contain' does not depend on any axioms
+'OctalGameTwelve.lowK15_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK15_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK15_b0' does not depend on any axioms
+'OctalGameTwelve.upK15_b1' does not depend on any axioms
+'OctalGameTwelve.upK15_b2' does not depend on any axioms
+'OctalGameTwelve.upK15_b3' does not depend on any axioms
+'OctalGameTwelve.upK15_b4' does not depend on any axioms
+'OctalGameTwelve.upK15_b5' does not depend on any axioms
+'OctalGameTwelve.upK15_b6' does not depend on any axioms
+'OctalGameTwelve.upK15_b7' does not depend on any axioms
+'OctalGameTwelve.upK15_b8' does not depend on any axioms
+'OctalGameTwelve.upK15_b9' does not depend on any axioms
+'OctalGameTwelve.upK15_b10' does not depend on any axioms
+'OctalGameTwelve.upK15_b11' does not depend on any axioms
+'OctalGameTwelve.upK15_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK15_check' does not depend on any axioms
+'OctalGameTwelve.first8K15_check' does not depend on any axioms
+'OctalGameTwelve.first16K15_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK16_valid' does not depend on any axioms
+'OctalGameTwelve.bktK16_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK16_contain' does not depend on any axioms
+'OctalGameTwelve.lowK16_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK16_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK16_b0' does not depend on any axioms
+'OctalGameTwelve.upK16_b1' does not depend on any axioms
+'OctalGameTwelve.upK16_b2' does not depend on any axioms
+'OctalGameTwelve.upK16_b3' does not depend on any axioms
+'OctalGameTwelve.upK16_b4' does not depend on any axioms
+'OctalGameTwelve.upK16_b5' does not depend on any axioms
+'OctalGameTwelve.upK16_b6' does not depend on any axioms
+'OctalGameTwelve.upK16_b7' does not depend on any axioms
+'OctalGameTwelve.upK16_b8' does not depend on any axioms
+'OctalGameTwelve.upK16_b9' does not depend on any axioms
+'OctalGameTwelve.upK16_b10' does not depend on any axioms
+'OctalGameTwelve.upK16_b11' does not depend on any axioms
+'OctalGameTwelve.upK16_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK16_check' does not depend on any axioms
+'OctalGameTwelve.first8K16_check' does not depend on any axioms
+'OctalGameTwelve.first16K16_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK17_valid' does not depend on any axioms
+'OctalGameTwelve.bktK17_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK17_contain' does not depend on any axioms
+'OctalGameTwelve.lowK17_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK17_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK17_b0' does not depend on any axioms
+'OctalGameTwelve.upK17_b1' does not depend on any axioms
+'OctalGameTwelve.upK17_b2' does not depend on any axioms
+'OctalGameTwelve.upK17_b3' does not depend on any axioms
+'OctalGameTwelve.upK17_b4' does not depend on any axioms
+'OctalGameTwelve.upK17_b5' does not depend on any axioms
+'OctalGameTwelve.upK17_b6' does not depend on any axioms
+'OctalGameTwelve.upK17_b7' does not depend on any axioms
+'OctalGameTwelve.upK17_b8' does not depend on any axioms
+'OctalGameTwelve.upK17_b9' does not depend on any axioms
+'OctalGameTwelve.upK17_b10' does not depend on any axioms
+'OctalGameTwelve.upK17_b11' does not depend on any axioms
+'OctalGameTwelve.upK17_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK17_check' does not depend on any axioms
+'OctalGameTwelve.first8K17_check' does not depend on any axioms
+'OctalGameTwelve.first16K17_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK18_valid' does not depend on any axioms
+'OctalGameTwelve.bktK18_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK18_contain' does not depend on any axioms
+'OctalGameTwelve.lowK18_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK18_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK18_b0' does not depend on any axioms
+'OctalGameTwelve.upK18_b1' does not depend on any axioms
+'OctalGameTwelve.upK18_b2' does not depend on any axioms
+'OctalGameTwelve.upK18_b3' does not depend on any axioms
+'OctalGameTwelve.upK18_b4' does not depend on any axioms
+'OctalGameTwelve.upK18_b5' does not depend on any axioms
+'OctalGameTwelve.upK18_b6' does not depend on any axioms
+'OctalGameTwelve.upK18_b7' does not depend on any axioms
+'OctalGameTwelve.upK18_b8' does not depend on any axioms
+'OctalGameTwelve.upK18_b9' does not depend on any axioms
+'OctalGameTwelve.upK18_b10' does not depend on any axioms
+'OctalGameTwelve.upK18_b11' does not depend on any axioms
+'OctalGameTwelve.upK18_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK18_check' does not depend on any axioms
+'OctalGameTwelve.first8K18_check' does not depend on any axioms
+'OctalGameTwelve.first16K18_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK19_valid' does not depend on any axioms
+'OctalGameTwelve.bktK19_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK19_contain' does not depend on any axioms
+'OctalGameTwelve.lowK19_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK19_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK19_b0' does not depend on any axioms
+'OctalGameTwelve.upK19_b1' does not depend on any axioms
+'OctalGameTwelve.upK19_b2' does not depend on any axioms
+'OctalGameTwelve.upK19_b3' does not depend on any axioms
+'OctalGameTwelve.upK19_b4' does not depend on any axioms
+'OctalGameTwelve.upK19_b5' does not depend on any axioms
+'OctalGameTwelve.upK19_b6' does not depend on any axioms
+'OctalGameTwelve.upK19_b7' does not depend on any axioms
+'OctalGameTwelve.upK19_b8' does not depend on any axioms
+'OctalGameTwelve.upK19_b9' does not depend on any axioms
+'OctalGameTwelve.upK19_b10' does not depend on any axioms
+'OctalGameTwelve.upK19_b11' does not depend on any axioms
+'OctalGameTwelve.upK19_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK19_check' does not depend on any axioms
+'OctalGameTwelve.first8K19_check' does not depend on any axioms
+'OctalGameTwelve.first16K19_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK20_valid' does not depend on any axioms
+'OctalGameTwelve.bktK20_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK20_contain' does not depend on any axioms
+'OctalGameTwelve.lowK20_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK20_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK20_b0' does not depend on any axioms
+'OctalGameTwelve.upK20_b1' does not depend on any axioms
+'OctalGameTwelve.upK20_b2' does not depend on any axioms
+'OctalGameTwelve.upK20_b3' does not depend on any axioms
+'OctalGameTwelve.upK20_b4' does not depend on any axioms
+'OctalGameTwelve.upK20_b5' does not depend on any axioms
+'OctalGameTwelve.upK20_b6' does not depend on any axioms
+'OctalGameTwelve.upK20_b7' does not depend on any axioms
+'OctalGameTwelve.upK20_b8' does not depend on any axioms
+'OctalGameTwelve.upK20_b9' does not depend on any axioms
+'OctalGameTwelve.upK20_b10' does not depend on any axioms
+'OctalGameTwelve.upK20_b11' does not depend on any axioms
+'OctalGameTwelve.upK20_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK20_check' does not depend on any axioms
+'OctalGameTwelve.first8K20_check' does not depend on any axioms
+'OctalGameTwelve.first16K20_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK21_valid' does not depend on any axioms
+'OctalGameTwelve.bktK21_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK21_contain' does not depend on any axioms
+'OctalGameTwelve.lowK21_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_b11' depends on axioms: [propext]
+'OctalGameTwelve.lowK21_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK21_b0' does not depend on any axioms
+'OctalGameTwelve.upK21_b1' does not depend on any axioms
+'OctalGameTwelve.upK21_b2' does not depend on any axioms
+'OctalGameTwelve.upK21_b3' does not depend on any axioms
+'OctalGameTwelve.upK21_b4' does not depend on any axioms
+'OctalGameTwelve.upK21_b5' does not depend on any axioms
+'OctalGameTwelve.upK21_b6' does not depend on any axioms
+'OctalGameTwelve.upK21_b7' does not depend on any axioms
+'OctalGameTwelve.upK21_b8' does not depend on any axioms
+'OctalGameTwelve.upK21_b9' does not depend on any axioms
+'OctalGameTwelve.upK21_b10' does not depend on any axioms
+'OctalGameTwelve.upK21_b11' does not depend on any axioms
+'OctalGameTwelve.upK21_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK21_check' does not depend on any axioms
+'OctalGameTwelve.first8K21_check' does not depend on any axioms
+'OctalGameTwelve.first16K21_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.partK22_valid' does not depend on any axioms
+'OctalGameTwelve.bktK22_sorted' does not depend on any axioms
+'OctalGameTwelve.bktK22_contain' does not depend on any axioms
+'OctalGameTwelve.lowK22_b0' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b1' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b2' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b3' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b4' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b5' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b6' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b7' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b8' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b9' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_b10' depends on axioms: [propext]
+'OctalGameTwelve.lowK22_valid' depends on axioms: [propext]
+'OctalGameTwelve.upK22_b0' does not depend on any axioms
+'OctalGameTwelve.upK22_b1' does not depend on any axioms
+'OctalGameTwelve.upK22_b2' does not depend on any axioms
+'OctalGameTwelve.upK22_b3' does not depend on any axioms
+'OctalGameTwelve.upK22_b4' does not depend on any axioms
+'OctalGameTwelve.upK22_b5' does not depend on any axioms
+'OctalGameTwelve.upK22_b6' does not depend on any axioms
+'OctalGameTwelve.upK22_b7' does not depend on any axioms
+'OctalGameTwelve.upK22_b8' does not depend on any axioms
+'OctalGameTwelve.upK22_b9' does not depend on any axioms
+'OctalGameTwelve.upK22_b10' does not depend on any axioms
+'OctalGameTwelve.upK22_valid' depends on axioms: [propext]
+'OctalGameTwelve.zerosK22_check' does not depend on any axioms
+'OctalGameTwelve.first8K22_check' does not depend on any axioms
+'OctalGameTwelve.first16K22_check' does not depend on any axioms
+'OctalGameTwelve.G_eq_zero_iff_flammenkamp_k22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_k22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_k22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.evalK22_1539_check' does not depend on any axioms
+'OctalGameTwelve.G_k22_1539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eq_of_pairwise_lt_of_mem_iff' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.pairwise_lt_range' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.filter_range_eq_of_strictlyIncreasing' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.flammenkamp_losing_below_70k_of_ge_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkamp_twelve_losing_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkamp_twelve_losing_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkamp_first_twelve_losing_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.thirteenth_losing_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.thirteenth_losing_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.k4_values_0_to_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkamp_fails_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.flammenkamp_fails_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.symRuns70_characterization_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_all_k_ge_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_8_fails_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_all_k_ge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_fails_k3_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.AffForm.eval_add' depends on axioms: [propext]
+'OctalGameTwelve.AffForm.eval_shift' depends on axioms: [propext]
+'OctalGameTwelve.AffForm.eval_subOne' depends on axioms: [propext]
+'OctalGameTwelve.AffForm.phi_add' depends on axioms: [propext]
+'OctalGameTwelve.AffForm.phi_shift' depends on axioms: [propext]
+'OctalGameTwelve.AffForm.phi_subOne' depends on axioms: [propext, Quot.sound]
+'OctalGameTwelve.G_k2_70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.evalK2_70_check' does not depend on any axioms
+'OctalGameTwelve.eval_le_of_gt_cmpThresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eval_le_of_gt_cmpThresh_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eval_le_of_gt_orderThresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eval_lt_of_gt_cmpThresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eval_lt_of_gt_cmpThresh_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.eval_lt_of_gt_orderThresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_fails_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.first_val_16_fails_k2_k3_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.lem_candidate_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.lem_candidate_parity_isLosing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.lem_symbolic_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.prop_beyond_block69_consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctalGameTwelve.thm_threshold_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

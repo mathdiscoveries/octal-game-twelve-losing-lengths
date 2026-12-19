@@ -241,7 +241,7 @@ theorem flammenkamp_fails_k2 :
   intro hall
   exact h25not ((hall 25 (by omega) (by omega)).mp G_k2_25)
 
-/-- **Failure for `k = 3` (Treblecross)**: the first twelve losing lengths are
+/-- **Failure for `k = 3`** (remove three adjacent pins): the first twelve losing lengths are
 `[8, 14, 24, 32, 34, 46, 56, 66, 78, 88, 100, 112]`; the 4th is `32` rather than `13*3 - 5 = 34`,
 so Flammenkamp's twelve-length law fails at `k = 3`. -/
 theorem flammenkamp_fails_k3 :
@@ -261,7 +261,8 @@ theorem flammenkamp_fails_k3 :
 1. `symRuns70` has exactly `175` runs.
 2. For every `k ≥ 23` (and in particular every `k ≥ 28`), `G k n` agrees with `symRuns70` on all
    of `[0, 70 * k)`.
-3. At `k = 22`, the pattern fails at `n = 1539 = 70 * 22 - 1` (`G 22 1539 = 23 ≠ 18`), proving
+3. At `k = 22`, the pattern fails at `n = 1539 = 70 * 22 - 1` (the run has value `18`; the
+   exact value `G 22 1539 = 23` is the separate library theorem `G_k22_1539`), proving
    that `23` is the exact threshold of the 175-run pattern below `70 * k`. -/
 theorem symRuns70_characterization_sharp :
     symRuns70.length = 175 ∧
@@ -352,5 +353,17 @@ theorem first_val_16_fails_k3_k4 :
   refine ⟨?_, ?_⟩
   · change G 3 110 ≠ 16; rw [G_k3_110]; decide
   · change G 4 150 ≠ 16; rw [G_k4_150]; decide
+
+/-- Companion 16 also fails at `k = 2` (`G 2 70 = 1 ≠ 16`), completing the exact threshold
+characterization of companion `16` (`40 * k - 10`) for all `k ≥ 2` in pure-kernel Lean 4. -/
+theorem first_val_16_fails_k2 :
+    G 2 (40 * 2 - 10) ≠ 16 := by
+  change G 2 70 ≠ 16
+  rw [G_k2_70]
+  decide
+
+theorem first_val_16_fails_k2_k3_k4 :
+    G 2 (40 * 2 - 10) ≠ 16 ∧ G 3 (40 * 3 - 10) ≠ 16 ∧ G 4 (40 * 4 - 10) ≠ 16 :=
+  ⟨first_val_16_fails_k2, first_val_16_fails_k3_k4.1, first_val_16_fails_k3_k4.2⟩
 
 end OctalGameTwelve

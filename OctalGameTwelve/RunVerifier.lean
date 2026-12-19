@@ -12,7 +12,7 @@ import Mathlib.Tactic
 /-!
 # Reflected Pure-Kernel Run-Table Verifiers (Concrete and Symbolic)
 
-Provides a unified, zero-axiom pure-kernel reflection engine for verifying run-length tables of
+Provides a unified pure-kernel reflection engine, using only Lean's standard axioms, for verifying run-length tables of
 `G k n` for the octal game `.0^(k-1)7`:
 1. `runs_sound`: abstract soundness theorem (strong induction on `n`) showing that any run-table
    partition of `[0, limit)` satisfying the base, lower-bound Minkowski covering, and upper-bound

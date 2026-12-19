@@ -12,7 +12,7 @@ import Mathlib.Tactic
 /-!
 # Elementary Hand Proof of the First Losing Length `3 * k - 1`
 
-Proves directly from the definition of `G k` (with zero computer assistance):
+Proves directly from the mex recurrence defining `G k`, without run-table certificates:
 1. `G k n = 0` for `n < k`.
 2. `G k n = 1` for `k ≤ n < 2 * k` (every `k ≥ 1`).
 3. `G k n = 2` for `2 * k ≤ n < 3 * k - 1` (every `k ≥ 2`).
