@@ -1,0 +1,4 @@
+wrote runs_and_thresholds.png (7.00 in x 2.72 in at 300 DPI)
+panel A: k = 4..40 on [0, 70k), 446 losing points plotted; stability k >= 23, T(70) = 27
+panel B: M = 1..360, T(70) = 27, T(180) = 66, T(360) = 130 (ratio T(360)/360 = 0.3611 <= 0.5)
+inset: 2680 non-origin breakpoints in M = 360, max(-b/a) = 0.3846 <= 0.5

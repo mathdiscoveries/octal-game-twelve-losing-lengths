@@ -1,0 +1,32 @@
+=== Section 1: Symbolic-interval Sprague-Grundy engine (all k) ===
+M = 70: 175 runs, T = 27 (<= 35), zeros = 1 trivial + 12 forms, tight phi = 1 at [(1, 0), (3, -1)]
+  first 10 runs: [((0, 0), 0), ((1, 0), 1), ((2, 0), 2), ((3, -1), 0), ((3, 0), 3), ((4, -1), 1), ((5, -1), 0), ((5, 0), 4), ((6, -2), 3), ((7, -2), 2)]
+  losing forms: [(3, -1), (5, -1), (9, -3), (13, -5), (17, -5), (21, -7), (29, -9), (33, -11), (41, -11), (49, -13), (65, -19), (69, -19)]
+M = 180: 832 runs, T = 66 (<= 90)
+M = 360: 2681 runs, T = 130 (<= 180), T(M)/M = 0.3611, max -b/a = 0.3846
+  intermediate thresholds T(21, 41, 70, 88, 179) = (8, 16, 27, 33, 66)
+  symbolic first occurrences: {8: (20, -5), 16: (40, -10), 32: (87, -23), 64: (178, -57), 128: (358, -109)}
+
+=== Section 2: Independent certificate verifier and planted faults ===
+verifier on M = 70 (175 runs, T = 27): VALID
+  mutation 1 (shift (69, -19) -> (69, -18)) caught: non-lexicographic breakpoints at 169: (69, -18) >= (69, -18)
+  mutation 2 (flip G(3k-1) from 0 to 1) caught: block 2 mismatch
+  mutation 3 (shift (5, -1) -> (5, -2)) caught: block 4 mismatch
+  mutation 4 (lower T from 27 to 21) caught: threshold exceeded in block 57
+
+=== Section 3: Direct concrete evaluation (k = 2..66) ===
+k = 4 game tree vs G_4: n = 0..24, 231 pairs (rows <= 20), 8 first moves from 11: PASS
+k = 2: [5, 9, 15, 21, 25, 29, 35, 39, 43, 55, 59, 63] (fails)
+k = 3: [8, 14, 24, 32, 34, 46, 56, 66, 78, 88, 100, 112] (fails)
+k = 4..66 (63 games): all match the twelve forms
+extra losing lengths below 72k, k = 4..40: [(4, 259), (5, 328)]
+candidate parity lemma: 446 losing lengths obey it
+runs below 70k, k = 20..25: [178, 177, 176, 175, 175, 175]
+pattern mismatches for 20 <= k <= 60: [20, 21, 22]; at k = 22 the last mismatch is n = 1539 (G = 23, pattern 18)
+failing small k per companion: {8: [2], 16: [2, 3, 4], 32: [2, 3, 4, 5, 6, 7], 64: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 128: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]}
+thirteenth losing lengths <= 20000, k = 4..12: {4: 259, 5: 328, 6: 1689, 7: 2900, 8: None, 9: None, 10: 1943, 11: 2144, 12: None}
+
+=== Section 4: Box 1 snippet, executed verbatim ===
+Box 1 snippet (k = 4..8): PASS
+
+ALL CHECKS PASSED (4/4 negative mutations caught)

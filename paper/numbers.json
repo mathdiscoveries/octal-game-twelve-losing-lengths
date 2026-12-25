@@ -1,0 +1,2763 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "m70_zero_runs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m70_tight_phi",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m70_half_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m70_zero_singletons",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m70_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m180_zeros",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m180_half_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m180_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m180_prefix_t70",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m360_zeros",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m360_half_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m360_prefix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m360_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m360_wedge",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_first_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_first_16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_first_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_first_64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_first_128",
+      "ok": true
+    },
+    {
+      "detail": "VALID",
+      "name": "verifier_accepts_m70",
+      "ok": true
+    },
+    {
+      "detail": "shift (69, -19) -> (69, -18)",
+      "name": "mutant_rejected_1",
+      "ok": true
+    },
+    {
+      "detail": "flip G(3k-1) from 0 to 1",
+      "name": "mutant_rejected_2",
+      "ok": true
+    },
+    {
+      "detail": "shift (5, -1) -> (5, -2)",
+      "name": "mutant_rejected_3",
+      "ok": true
+    },
+    {
+      "detail": "lower T from 27 to 21",
+      "name": "mutant_rejected_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mutation_locations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_list",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_fails_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_fails_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_list",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_fails_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "g4_opening",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_fails_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fails_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fails_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fails_k22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_k32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k62",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k62",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k62",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k62",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k62",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "twelve_k66",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_k66",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_k66",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_k66",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_k66",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "extra_below_72k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pattern_mismatch_k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pattern_runs_k23_60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "j13_table",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp8_fail_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp16_fail_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp32_fail_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp64_fail_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "comp128_fail_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k22_witness",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_snippet",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "extra_max_k",
+      "note": "input_param:extra lengths for k = 4..40",
+      "raw": "40"
+    },
+    {
+      "key": "j13_cap",
+      "note": "input_param:thirteenth-length search cap",
+      "raw": "20000"
+    },
+    {
+      "key": "k128_gap_lo",
+      "note": "input_param:first k left to archive",
+      "raw": "33"
+    },
+    {
+      "key": "k128_max",
+      "note": "input_param:direct check of 128, k <= 32",
+      "raw": "32"
+    },
+    {
+      "key": "kconc_max",
+      "note": "input_param:direct evaluation k = 2..66",
+      "raw": "66"
+    },
+    {
+      "key": "m_main",
+      "note": "input_param:horizon M of Theorem 1",
+      "raw": "70"
+    },
+    {
+      "key": "m_mid",
+      "note": "input_param:companion horizon M = 180",
+      "raw": "180"
+    },
+    {
+      "key": "m_wide",
+      "note": "input_param:companion horizon M = 360",
+      "raw": "360"
+    },
+    {
+      "key": "pat_hi",
+      "note": "input_param:pattern comparison to k = 60",
+      "raw": "60"
+    },
+    {
+      "key": "pat_lo",
+      "note": "input_param:pattern comparison from k = 20",
+      "raw": "20"
+    },
+    {
+      "key": "t_mutant",
+      "note": "input_param:lowered threshold of mutation 4",
+      "raw": "21"
+    },
+    {
+      "key": "tree_n_max",
+      "note": "input_param:k = 4 single rows n = 0..24",
+      "raw": "24"
+    },
+    {
+      "key": "tree_pair_max",
+      "note": "input_param:k = 4 two rows <= 20",
+      "raw": "20"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tab_companions": "$8$ & $20k - 5$ & $k > 2$ & $21$ & $8$ \\\\\n$16$ & $40k - 10$ & $k > 4$ & $41$ & $16$ \\\\\n$32$ & $87k - 23$ & $k > 7$ & $88$ & $33$ \\\\\n$64$ & $178k - 57$ & $k > 13$ & $179$ & $66$ \\\\\n$128$ & $358k - 109$ & $k > 22$ & $360$ & $130$ \\\\",
+    "tab_small_k": "$4$ & $11$ & $19$ & $33$ & $47$ & $63$ & $77$ & $107$ & $121$ & $153$ & $183$ & $241$ & $257$ & $259$ \\\\\n$5$ & $14$ & $24$ & $42$ & $60$ & $80$ & $98$ & $136$ & $154$ & $194$ & $232$ & $306$ & $326$ & $328$ \\\\\n$6$ & $17$ & $29$ & $51$ & $73$ & $97$ & $119$ & $165$ & $187$ & $235$ & $281$ & $371$ & $395$ & $1689$ \\\\\n$7$ & $20$ & $34$ & $60$ & $86$ & $114$ & $140$ & $194$ & $220$ & $276$ & $330$ & $436$ & $464$ & $2900$ \\\\\n$8$ & $23$ & $39$ & $69$ & $99$ & $131$ & $161$ & $223$ & $253$ & $317$ & $379$ & $501$ & $533$ & --- \\\\\n$9$ & $26$ & $44$ & $78$ & $112$ & $148$ & $182$ & $252$ & $286$ & $358$ & $428$ & $566$ & $602$ & --- \\\\\n$10$ & $29$ & $49$ & $87$ & $125$ & $165$ & $203$ & $281$ & $319$ & $399$ & $477$ & $631$ & $671$ & $1943$ \\\\\n$11$ & $32$ & $54$ & $96$ & $138$ & $182$ & $224$ & $310$ & $352$ & $440$ & $526$ & $696$ & $740$ & $2144$ \\\\\n$12$ & $35$ & $59$ & $105$ & $151$ & $199$ & $245$ & $339$ & $385$ & $481$ & $575$ & $761$ & $809$ & --- \\\\"
+  },
+  "values": {
+    "bp360": {
+      "auxiliary": false,
+      "key": "bp360",
+      "note": "Non-origin breakpoints at M = 360",
+      "ratio": null,
+      "raw": "2680",
+      "tex": "2680",
+      "word": "two thousand six hundred eighty"
+    },
+    "comp128_a": {
+      "auxiliary": false,
+      "key": "comp128_a",
+      "note": "Companion 128: alpha",
+      "ratio": null,
+      "raw": "358",
+      "tex": "358",
+      "word": "three hundred fifty-eight"
+    },
+    "comp128_b": {
+      "auxiliary": false,
+      "key": "comp128_b",
+      "note": "Companion 128: beta",
+      "ratio": null,
+      "raw": "109",
+      "tex": "109",
+      "word": "one hundred nine"
+    },
+    "comp128_cut": {
+      "auxiliary": false,
+      "key": "comp128_cut",
+      "note": "Companion 128: largest failing k",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "comp128_kmin": {
+      "auxiliary": false,
+      "key": "comp128_kmin",
+      "note": "Symbolic route for 128: k > T(360)",
+      "ratio": null,
+      "raw": "131",
+      "tex": "131",
+      "word": "one hundred thirty-one"
+    },
+    "comp16_a": {
+      "auxiliary": false,
+      "key": "comp16_a",
+      "note": "Companion 16: alpha",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "comp16_b": {
+      "auxiliary": false,
+      "key": "comp16_b",
+      "note": "Companion 16: beta",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "comp16_cut": {
+      "auxiliary": false,
+      "key": "comp16_cut",
+      "note": "Companion 16: largest failing k",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "comp32_a": {
+      "auxiliary": false,
+      "key": "comp32_a",
+      "note": "Companion 32: alpha",
+      "ratio": null,
+      "raw": "87",
+      "tex": "87",
+      "word": "eighty-seven"
+    },
+    "comp32_b": {
+      "auxiliary": false,
+      "key": "comp32_b",
+      "note": "Companion 32: beta",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "comp32_cut": {
+      "auxiliary": false,
+      "key": "comp32_cut",
+      "note": "Companion 32: largest failing k",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "comp64_a": {
+      "auxiliary": false,
+      "key": "comp64_a",
+      "note": "Companion 64: alpha",
+      "ratio": null,
+      "raw": "178",
+      "tex": "178",
+      "word": "one hundred seventy-eight"
+    },
+    "comp64_b": {
+      "auxiliary": false,
+      "key": "comp64_b",
+      "note": "Companion 64: beta",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "comp64_cut": {
+      "auxiliary": false,
+      "key": "comp64_cut",
+      "note": "Companion 64: largest failing k",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "comp8_a": {
+      "auxiliary": false,
+      "key": "comp8_a",
+      "note": "Companion 8: alpha",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "comp8_b": {
+      "auxiliary": false,
+      "key": "comp8_b",
+      "note": "Companion 8: beta",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "comp8_cut": {
+      "auxiliary": false,
+      "key": "comp8_cut",
+      "note": "Companion 8: largest failing k",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "extra_k4": {
+      "auxiliary": false,
+      "key": "extra_k4",
+      "note": "Thirteenth losing length, k = 4",
+      "ratio": null,
+      "raw": "259",
+      "tex": "259",
+      "word": "two hundred fifty-nine"
+    },
+    "extra_k4_ratio": {
+      "auxiliary": false,
+      "key": "extra_k4_ratio",
+      "note": "259/4",
+      "ratio": null,
+      "raw": "64.75",
+      "tex": "64.75",
+      "word": null
+    },
+    "extra_k5": {
+      "auxiliary": false,
+      "key": "extra_k5",
+      "note": "Thirteenth losing length, k = 5",
+      "ratio": null,
+      "raw": "328",
+      "tex": "328",
+      "word": "three hundred twenty-eight"
+    },
+    "extra_k5_ratio": {
+      "auxiliary": false,
+      "key": "extra_k5_ratio",
+      "note": "328/5",
+      "ratio": null,
+      "raw": "65.6",
+      "tex": "65.6",
+      "word": null
+    },
+    "extra_max_k": {
+      "auxiliary": false,
+      "key": "extra_max_k",
+      "note": "input_param:extra lengths for k = 4..40",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "first_ten_runs": {
+      "auxiliary": true,
+      "key": "first_ten_runs",
+      "note": "First ten runs ((a, b), v)",
+      "ratio": null,
+      "raw": "((0, 0), 0),\\ ((1, 0), 1),\\ ((2, 0), 2),\\ ((3, -1), 0),\\ ((3, 0), 3),\\ ((4, -1), 1),\\ ((5, -1), 0),\\ ((5, 0), 4),\\ ((6, -2), 3),\\ ((7, -2), 2)",
+      "tex": "((0, 0), 0),\\ ((1, 0), 1),\\ ((2, 0), 2),\\ ((3, -1), 0),\\ ((3, 0), 3),\\ ((4, -1), 1),\\ ((5, -1), 0),\\ ((5, 0), 4),\\ ((6, -2), 3),\\ ((7, -2), 2)",
+      "word": null
+    },
+    "h16": {
+      "auxiliary": false,
+      "key": "h16",
+      "note": "Block a + 1 holding first 16",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "h32": {
+      "auxiliary": false,
+      "key": "h32",
+      "note": "Block a + 1 holding first 32",
+      "ratio": null,
+      "raw": "88",
+      "tex": "88",
+      "word": "eighty-eight"
+    },
+    "h64": {
+      "auxiliary": false,
+      "key": "h64",
+      "note": "Block a + 1 holding first 64",
+      "ratio": null,
+      "raw": "179",
+      "tex": "179",
+      "word": "one hundred seventy-nine"
+    },
+    "h8": {
+      "auxiliary": false,
+      "key": "h8",
+      "note": "Block a + 1 holding first 8",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "j13_cap": {
+      "auxiliary": false,
+      "key": "j13_cap",
+      "note": "input_param:thirteenth-length search cap",
+      "ratio": null,
+      "raw": "20000",
+      "tex": "20{,}000",
+      "word": "twenty thousand"
+    },
+    "k128_gap_lo": {
+      "auxiliary": false,
+      "key": "k128_gap_lo",
+      "note": "input_param:first k left to archive",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "k128_max": {
+      "auxiliary": false,
+      "key": "k128_max",
+      "note": "input_param:direct check of 128, k <= 32",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "k22_g": {
+      "auxiliary": false,
+      "key": "k22_g",
+      "note": "G_22(1539)",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "k22_n": {
+      "auxiliary": false,
+      "key": "k22_n",
+      "note": "Last mismatch n at k = 22",
+      "ratio": null,
+      "raw": "1539",
+      "tex": "1539",
+      "word": "one thousand five hundred thirty-nine"
+    },
+    "k22_pattern": {
+      "auxiliary": false,
+      "key": "k22_pattern",
+      "note": "Pattern value at 1539, k = 22",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "k2_fifth": {
+      "auxiliary": false,
+      "key": "k2_fifth",
+      "note": "Fifth losing length for k = 2",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "k2_list": {
+      "auxiliary": true,
+      "key": "k2_list",
+      "note": "First twelve losing lengths, k = 2",
+      "ratio": null,
+      "raw": "5, 9, 15, 21, 25, 29, 35, 39, 43, 55, 59, 63",
+      "tex": "5, 9, 15, 21, 25, 29, 35, 39, 43, 55, 59, 63",
+      "word": null
+    },
+    "k3_fourth": {
+      "auxiliary": false,
+      "key": "k3_fourth",
+      "note": "Fourth losing length for k = 3",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "k3_list": {
+      "auxiliary": true,
+      "key": "k3_list",
+      "note": "First twelve losing lengths, k = 3",
+      "ratio": null,
+      "raw": "8, 14, 24, 32, 34, 46, 56, 66, 78, 88, 100, 112",
+      "tex": "8, 14, 24, 32, 34, 46, 56, 66, 78, 88, 100, 112",
+      "word": null
+    },
+    "kconc_max": {
+      "auxiliary": false,
+      "key": "kconc_max",
+      "note": "input_param:direct evaluation k = 2..66",
+      "ratio": null,
+      "raw": "66",
+      "tex": "66",
+      "word": "sixty-six"
+    },
+    "ksym_min": {
+      "auxiliary": false,
+      "key": "ksym_min",
+      "note": "Python symbolic route: every k >= T(70)+1",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "last_form_k4": {
+      "auxiliary": false,
+      "key": "last_form_k4",
+      "note": "69k - 19 at k = 4",
+      "ratio": null,
+      "raw": "257",
+      "tex": "257",
+      "word": "two hundred fifty-seven"
+    },
+    "last_form_k5": {
+      "auxiliary": false,
+      "key": "last_form_k5",
+      "note": "69k - 19 at k = 5",
+      "ratio": null,
+      "raw": "326",
+      "tex": "326",
+      "word": "three hundred twenty-six"
+    },
+    "m_main": {
+      "auxiliary": false,
+      "key": "m_main",
+      "note": "input_param:horizon M of Theorem 1",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "m_mid": {
+      "auxiliary": false,
+      "key": "m_mid",
+      "note": "input_param:companion horizon M = 180",
+      "ratio": null,
+      "raw": "180",
+      "tex": "180",
+      "word": "one hundred eighty"
+    },
+    "m_wide": {
+      "auxiliary": false,
+      "key": "m_wide",
+      "note": "input_param:companion horizon M = 360",
+      "ratio": null,
+      "raw": "360",
+      "tex": "360",
+      "word": "three hundred sixty"
+    },
+    "mut1_bp": {
+      "auxiliary": false,
+      "key": "mut1_bp",
+      "note": "Mutation 1 caught at breakpoint index",
+      "ratio": null,
+      "raw": "169",
+      "tex": "169",
+      "word": "one hundred sixty-nine"
+    },
+    "mut2_block": {
+      "auxiliary": false,
+      "key": "mut2_block",
+      "note": "Mutation 2 caught at block",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "mut3_block": {
+      "auxiliary": false,
+      "key": "mut3_block",
+      "note": "Mutation 3 caught at block",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "mut4_block": {
+      "auxiliary": false,
+      "key": "mut4_block",
+      "note": "Mutation 4 caught at block",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "mutations": {
+      "auxiliary": false,
+      "key": "mutations",
+      "note": "Planted faults rejected",
+      "ratio": "4/4",
+      "raw": "4/4",
+      "tex": "4/4",
+      "word": null
+    },
+    "n_forms": {
+      "auxiliary": false,
+      "key": "n_forms",
+      "note": "Nontrivial zero runs below 70k",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "n_games": {
+      "auxiliary": false,
+      "key": "n_games",
+      "note": "Games k = 4..66 matching all twelve forms",
+      "ratio": null,
+      "raw": "63",
+      "tex": "63",
+      "word": "sixty-three"
+    },
+    "parity_checked": {
+      "auxiliary": false,
+      "key": "parity_checked",
+      "note": "Losing lengths in [k, 70k), k = 4..40, obeying Lemma 3",
+      "ratio": null,
+      "raw": "446",
+      "tex": "446",
+      "word": "four hundred forty-six"
+    },
+    "pat_hi": {
+      "auxiliary": false,
+      "key": "pat_hi",
+      "note": "input_param:pattern comparison to k = 60",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "pat_lo": {
+      "auxiliary": false,
+      "key": "pat_lo",
+      "note": "input_param:pattern comparison from k = 20",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "runs180": {
+      "auxiliary": false,
+      "key": "runs180",
+      "note": "Symbolic runs on [0, 180k)",
+      "ratio": null,
+      "raw": "832",
+      "tex": "832",
+      "word": "eight hundred thirty-two"
+    },
+    "runs360": {
+      "auxiliary": false,
+      "key": "runs360",
+      "note": "Symbolic runs on [0, 360k)",
+      "ratio": null,
+      "raw": "2681",
+      "tex": "2681",
+      "word": "two thousand six hundred eighty-one"
+    },
+    "runs70": {
+      "auxiliary": false,
+      "key": "runs70",
+      "note": "Symbolic runs on [0, 70k)",
+      "ratio": null,
+      "raw": "175",
+      "tex": "175",
+      "word": "one hundred seventy-five"
+    },
+    "runs_k20": {
+      "auxiliary": false,
+      "key": "runs_k20",
+      "note": "Concrete runs below 70k, k = 20",
+      "ratio": null,
+      "raw": "178",
+      "tex": "178",
+      "word": "one hundred seventy-eight"
+    },
+    "runs_k21": {
+      "auxiliary": false,
+      "key": "runs_k21",
+      "note": "Concrete runs below 70k, k = 21",
+      "ratio": null,
+      "raw": "177",
+      "tex": "177",
+      "word": "one hundred seventy-seven"
+    },
+    "runs_k22": {
+      "auxiliary": false,
+      "key": "runs_k22",
+      "note": "Concrete runs below 70k, k = 22",
+      "ratio": null,
+      "raw": "176",
+      "tex": "176",
+      "word": "one hundred seventy-six"
+    },
+    "slope360": {
+      "auxiliary": false,
+      "key": "slope360",
+      "note": "max -b/a over non-origin breakpoints at M = 360",
+      "ratio": null,
+      "raw": "0.3846",
+      "tex": "0.3846",
+      "word": null
+    },
+    "stable_kmin": {
+      "auxiliary": false,
+      "key": "stable_kmin",
+      "note": "Pattern exact for k >= 23",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "t180": {
+      "auxiliary": false,
+      "key": "t180",
+      "note": "Recorded threshold T(180)",
+      "ratio": null,
+      "raw": "66",
+      "tex": "66",
+      "word": "sixty-six"
+    },
+    "t180_half": {
+      "auxiliary": false,
+      "key": "t180_half",
+      "note": "floor(180/2)",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "t360": {
+      "auxiliary": false,
+      "key": "t360",
+      "note": "Recorded threshold T(360)",
+      "ratio": null,
+      "raw": "130",
+      "tex": "130",
+      "word": "one hundred thirty"
+    },
+    "t360_half": {
+      "auxiliary": false,
+      "key": "t360_half",
+      "note": "floor(360/2)",
+      "ratio": null,
+      "raw": "180",
+      "tex": "180",
+      "word": "one hundred eighty"
+    },
+    "t360_ratio": {
+      "auxiliary": false,
+      "key": "t360_ratio",
+      "note": "T(360)/360",
+      "ratio": null,
+      "raw": "0.3611",
+      "tex": "0.3611",
+      "word": null
+    },
+    "t70": {
+      "auxiliary": false,
+      "key": "t70",
+      "note": "Recorded threshold T(70)",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "t70_half": {
+      "auxiliary": false,
+      "key": "t70_half",
+      "note": "floor(70/2), the Theorem 5 bound",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "t_mutant": {
+      "auxiliary": false,
+      "key": "t_mutant",
+      "note": "input_param:lowered threshold of mutation 4",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "thr16": {
+      "auxiliary": false,
+      "key": "thr16",
+      "note": "T(a + 1) for first 16",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "thr32": {
+      "auxiliary": false,
+      "key": "thr32",
+      "note": "T(a + 1) for first 32",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "thr64": {
+      "auxiliary": false,
+      "key": "thr64",
+      "note": "T(a + 1) for first 64",
+      "ratio": null,
+      "raw": "66",
+      "tex": "66",
+      "word": "sixty-six"
+    },
+    "thr8": {
+      "auxiliary": false,
+      "key": "thr8",
+      "note": "T(a + 1) for first 8",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "tree_first_moves": {
+      "auxiliary": false,
+      "key": "tree_first_moves",
+      "note": "First moves from 3k - 1 = 11",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "tree_n_max": {
+      "auxiliary": false,
+      "key": "tree_n_max",
+      "note": "input_param:k = 4 single rows n = 0..24",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "tree_pair_max": {
+      "auxiliary": false,
+      "key": "tree_pair_max",
+      "note": "input_param:k = 4 two rows <= 20",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "tree_pairs": {
+      "auxiliary": false,
+      "key": "tree_pairs",
+      "note": "Unordered two-row pairs checked, k = 4",
+      "ratio": null,
+      "raw": "231",
+      "tex": "231",
+      "word": "two hundred thirty-one"
+    },
+    "true_threshold": {
+      "auxiliary": false,
+      "key": "true_threshold",
+      "note": "Largest k where the pattern fails",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "verify_last_block": {
+      "auxiliary": false,
+      "key": "verify_last_block",
+      "note": "Verifier re-evaluates blocks c = 1..M-1",
+      "ratio": null,
+      "raw": "69",
+      "tex": "69",
+      "word": "sixty-nine"
+    }
+  }
+}

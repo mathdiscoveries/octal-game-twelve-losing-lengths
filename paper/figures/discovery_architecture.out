@@ -1,0 +1,5 @@
+wrote discovery_architecture.png (7.00 in x 2.45 in at 300 DPI)
+tiers shown: 5 of 6 Lean 4 (Thm. 1, Prop. 2, Lem. 3, Lem. 4, Thm. 5); 1 of 6 Lean+Cert (Prop. 6)
+footer: flat borderless Unsettled row for Conjecture 7 (outside the proved-result count)
+card 2: threshold T(M) <= floor(M/2) stated alone; row-length range 0 <= n < (2k-1)k (M = 2k-1) contains [0, k^2)
+card 3: 128 split as compute.py (M = 360 for k >= 131, direct k <= 32) and archived checks 33 <= k <= 130
