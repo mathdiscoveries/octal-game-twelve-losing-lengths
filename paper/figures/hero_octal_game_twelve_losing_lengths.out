@@ -1,5 +1,0 @@
-wrote hero_octal_game_twelve_losing_lengths.png (6.50 in x 1.56 in at 300 DPI)
-panel A: G_4(0..20) = [0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 0, 3, 3, 3, 1, 1, 1, 1, 0, 4]
-panel B: k = 4..40, plotted 444 form points across 12 asymptotes [3, 5, 9, 13, 17, 21, 29, 33, 41, 49, 65, 69]
-panel B extra losing lengths below 72k: [(64.75, 4), (65.6, 5)]
-recorded threshold line: T(70) = 27 (symbolic 175 runs valid for all k >= 28)

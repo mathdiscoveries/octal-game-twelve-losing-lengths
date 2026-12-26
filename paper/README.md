@@ -5,9 +5,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic exact recomputation for Flammenkamp's twelve losing lengths (.0^{k-1}7). | Sections 1, 2, 4, 6, 7 | 61 s |
-| `paper/figures/make_architecture.py` | Generate Discovery & Proof Architecture schematic (7.00 in x 2.45 in, 300 DPI). | not named in the text | 20 s |
-| `paper/figures/make_hero.py` | Generate Page-1 wide hero graphic at 1:1 print scale (6.50 in x 1.56 in, 300 DPI). | not named in the text | 4 s |
-| `paper/figures/make_runs_and_thresholds.py` | Generate Body Figure 2: Nimber Run Structure & Symbolic Threshold Bound (7.00 in x 2.72 in, 300 DPI). | not named in the text | 13 s |
 | `paper/sweep/kint.c` | kint.c -- Grundy values of the remove-k-pins game .0^(k-1)7 for ONE k, on integers, by lazy per-run cursors in a two-level calendar. | not named in the text | not run for this page |
 | `paper/sweep/ksym.c` | ksym.c -- the remove-k-pins game .0^(k-1)7 for ALL large k at once. | not named in the text | not run for this page |
 
@@ -17,8 +14,8 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 The programs in C need a C compiler.
 
 ## The programs in `sweep/`
